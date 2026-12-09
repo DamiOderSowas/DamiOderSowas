@@ -223,10 +223,12 @@ class Firmware(
             ControlId.LPF -> setPartParam(Param.FILTER_TYPE, 0)
             ControlId.HPF -> setPartParam(Param.FILTER_TYPE, 1)
             ControlId.BPF -> setPartParam(Param.FILTER_TYPE, 2)
-            ControlId.BPM_SYNC -> setPartParam(Param.BPM_SYNC, 1 - pattern.parts[part][Param.BPM_SYNC])
+            // Shift + MFX Send = BPM Sync of the modulation (unverified shortcut; also in the part menu)
+            ControlId.MFX_SEND -> if (shift) setPartParam(Param.BPM_SYNC, 1 - pattern.parts[part][Param.BPM_SYNC])
+                else setPartParam(Param.MFX_SEND, 1 - pattern.parts[part][Param.MFX_SEND])
             ControlId.AMP_EG -> setPartParam(Param.AMP_EG, 1 - pattern.parts[part][Param.AMP_EG], recordMotion = true)
             ControlId.IFX_ON -> setPartParam(Param.IFX_ON, 1 - pattern.parts[part][Param.IFX_ON], recordMotion = true)
-            ControlId.MASTER_FX -> if (shift) setPartParam(Param.MFX_SEND, 1 - pattern.parts[part][Param.MFX_SEND]) else setTouchMode(TouchMode.MASTER_FX)
+            ControlId.MASTER_FX -> setTouchMode(TouchMode.MASTER_FX)
             ControlId.TOUCH_SCALE -> setTouchMode(TouchMode.TOUCH_SCALE)
             ControlId.GATE_ARP -> setTouchMode(TouchMode.GATE_ARP)
             ControlId.MFX_HOLD -> { mfxHold = !mfxHold; pattern.mfxHold = mfxHold; engine.setMfxHold(mfxHold); dirty = true }
@@ -475,6 +477,43 @@ class Firmware(
         popupUntil = clock() + 1500
     }
 
+    /** Extended mode (mixer): change a parameter of any part without changing the selection. */
+    fun setParamOf(p: Int, param: Param, value: Int) {
+        val keep = part
+        part = p.coerceIn(0, 15)
+        setPartParam(param, value)
+        part = keep
+    }
+
+    /** Extended mode: mute / solo from the mixer. */
+    fun setMuted(p: Int, muted: Boolean) {
+        pattern.muteMask = if (muted) pattern.muteMask or (1 shl p) else pattern.muteMask and (1 shl p).inv()
+        syncMutes()
+    }
+
+    /** Store a pattern into a slot (project manager / demo loader). Loads it if it is the current slot. */
+    fun storePattern(s: Int, pd: PatternData) {
+        project.patterns[s] = pd.copy()
+        if (s == slot) {
+            pattern = pd.copy()
+            engine.loadPattern(s, pattern)
+            sendPatternGlobals()
+            dirty = false; undoBuffer = null
+        } else engine.loadPattern(s, project.patterns[s])
+        emit(FirmwareEvent.StateChanged)
+    }
+
+    /** Rename the edit buffer (extended mode; the hardware uses the menu with the value dial). */
+    fun renamePattern(name: String) { pattern.name = name.take(19); dirty = true }
+
+    /** Normalised position (0..1) of a knob for drawing, -1 for endless encoders. */
+    fun knobPosition(id: ControlId): Float = when (id) {
+        ControlId.VOLUME -> masterVolume / 127f
+        ControlId.INPUT_LEVEL -> inputLevel / 127f
+        ControlId.VALUE -> -1f
+        else -> knobParam(id)?.let { p -> (pattern.parts[part][p] - p.min).toFloat() / (p.max - p.min) } ?: 0f
+    }
+
     private var popupBar = -1f
     private var popupOrig = -1f
 
@@ -691,7 +730,7 @@ class Firmware(
             fieldItem("Chain To", PatternField.CHAIN_TO, { pattern.chainTo }, { if (it < 0) "Off" else "P%03d".format(it + 1) }),
             fieldItem("Chain Repeat", PatternField.CHAIN_REPEAT, { pattern.chainRepeat }),
         )
-        Screen.PART_MENU -> listOf(Param.VOICE_ASSIGN, Param.MOTION_SEQ, Param.PRIORITY, Param.MFX_SEND, Param.PAD_VELOCITY,
+        Screen.PART_MENU -> listOf(Param.VOICE_ASSIGN, Param.MOTION_SEQ, Param.PRIORITY, Param.BPM_SYNC, Param.MFX_SEND, Param.PAD_VELOCITY,
             Param.SCALE_MODE, Param.GLIDE, Param.REVERSE, Param.START).map { partItem(it) }
         Screen.GLOBAL_MENU -> listOf(
             boolItem("Pattern Chain", { project.global.patternChain }) { project.global.patternChain = it; engine.setChainEnabled(it) },
@@ -763,7 +802,7 @@ class Firmware(
             ControlId.LPF -> on(pd[Param.FILTER_TYPE] == 0)
             ControlId.HPF -> on(pd[Param.FILTER_TYPE] == 1)
             ControlId.BPF -> on(pd[Param.FILTER_TYPE] == 2)
-            ControlId.BPM_SYNC -> on(pd[Param.BPM_SYNC] == 1)
+            ControlId.MFX_SEND -> on(pd[Param.MFX_SEND] == 1)
             ControlId.AMP_EG -> on(pd[Param.AMP_EG] == 1)
             ControlId.IFX_ON -> on(pd[Param.IFX_ON] == 1)
             ControlId.MASTER_FX -> on(touchMode == TouchMode.MASTER_FX)

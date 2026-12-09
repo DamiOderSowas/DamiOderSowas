@@ -81,7 +81,8 @@ class FirmwareTest {
         tap(ControlId.BPF); assertEquals(2, fw.pattern.parts[0][Param.FILTER_TYPE])
         tap(ControlId.AMP_EG); assertEquals(1, fw.pattern.parts[0][Param.AMP_EG])
         tap(ControlId.IFX_ON); tap(ControlId.IFX_ON); assertEquals(0, fw.pattern.parts[0][Param.IFX_ON])
-        tap(ControlId.BPM_SYNC); assertEquals(0, fw.pattern.parts[0][Param.BPM_SYNC])
+        tap(ControlId.MFX_SEND); assertEquals(1, fw.pattern.parts[0][Param.MFX_SEND])
+        shiftTap(ControlId.MFX_SEND); assertEquals(0, fw.pattern.parts[0][Param.BPM_SYNC])
     }
 
     @Test fun muteAndSolo() {

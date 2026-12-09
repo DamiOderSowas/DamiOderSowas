@@ -44,7 +44,7 @@ enum class ControlId(val key: String, val label: String, val kind: ControlKind) 
     MODULATION("modulation", "Modulation", ControlKind.KNOB),
     DEPTH("depth", "Depth", ControlKind.KNOB),
     SPEED("speed", "Speed", ControlKind.KNOB),
-    BPM_SYNC("bpm_sync", "BPM Sync", ControlKind.BUTTON),
+    MFX_SEND("mfx_send", "MFX Send", ControlKind.BUTTON),
     LEVEL("level", "Level", ControlKind.KNOB),
     PAN("pan", "Pan", ControlKind.KNOB),
     ATTACK("attack", "Attack", ControlKind.KNOB),

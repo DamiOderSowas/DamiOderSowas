@@ -109,7 +109,7 @@ object HardwareLayout {
         add(e(ControlId.HPF, 359f, 191f, 29f, 12f, Shape.BUTTON_SMALL, LabelPos.INSIDE))
         add(e(ControlId.BPF, 390f, 191f, 29f, 12f, Shape.BUTTON_SMALL, LabelPos.INSIDE))
         add(e(ControlId.SPEED, 438.5f, 191f, 26f, 26f, Shape.KNOB_SMALL, LabelPos.BELOW))
-        add(e(ControlId.BPM_SYNC, 488.5f, 191f, 29f, 12f, Shape.BUTTON_SMALL, LabelPos.INSIDE))
+        add(e(ControlId.MFX_SEND, 488.5f, 191f, 29f, 12f, Shape.BUTTON_SMALL, LabelPos.INSIDE))
         add(e(ControlId.AMP_EG, 540f, 191f, 29f, 12f, Shape.BUTTON_SMALL, LabelPos.INSIDE))
         add(e(ControlId.IFX_ON, 591.5f, 191f, 29f, 12f, Shape.BUTTON_SMALL, LabelPos.INSIDE))
 

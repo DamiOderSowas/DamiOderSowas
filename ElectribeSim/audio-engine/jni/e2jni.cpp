@@ -3,7 +3,9 @@
 // the audio thread only runs Engine::render().
 #include <jni.h>
 
+#include <algorithm>
 #include <chrono>
+#include <cstdio>
 #include <cstring>
 #include <memory>
 #include <string>

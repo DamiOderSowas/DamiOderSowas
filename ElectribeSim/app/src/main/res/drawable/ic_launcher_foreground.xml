@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- simple generic icon: 4x2 pad grid with one lit pad (own design, no brand marks) -->
+    <path android:fillColor="#2E2729" android:pathData="M28,40h10v10h-10z M42,40h10v10h-10z M56,40h10v10h-10z M70,40h10v10h-10z M28,54h10v10h-10z M42,54h10v10h-10z M56,54h10v10h-10z M70,54h10v10h-10z"/>
+    <path android:fillColor="#FF2A2A" android:pathData="M33,45m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    <path android:fillColor="#B04DFF" android:pathData="M61,59m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+</vector>
