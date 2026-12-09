@@ -1,0 +1,422 @@
+[
+ {
+  "number": 1,
+  "file": "001_clt_01.json",
+  "name": "CLT 01 150",
+  "style": "Classic Tekk",
+  "tempo": 150.0
+ },
+ {
+  "number": 2,
+  "file": "002_clt_02.json",
+  "name": "CLT 02 160",
+  "style": "Classic Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 3,
+  "file": "003_clt_03.json",
+  "name": "CLT Drop2 03",
+  "style": "Classic Tekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 4,
+  "file": "004_clt_04.json",
+  "name": "CLT 04 175",
+  "style": "Classic Tekk",
+  "tempo": 175.0
+ },
+ {
+  "number": 5,
+  "file": "005_clt_05.json",
+  "name": "CLT Build 05",
+  "style": "Classic Tekk",
+  "tempo": 150.0
+ },
+ {
+  "number": 6,
+  "file": "006_ugt_01.json",
+  "name": "UGT 01 160",
+  "style": "Underground Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 7,
+  "file": "007_ugt_02.json",
+  "name": "UGT 02 170",
+  "style": "Underground Tekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 8,
+  "file": "008_ugt_03.json",
+  "name": "UGT Drop2 03",
+  "style": "Underground Tekk",
+  "tempo": 175.0
+ },
+ {
+  "number": 9,
+  "file": "009_ugt_04.json",
+  "name": "UGT 04 160",
+  "style": "Underground Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 10,
+  "file": "010_ugt_05.json",
+  "name": "UGT Build 05",
+  "style": "Underground Tekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 11,
+  "file": "011_htk_01.json",
+  "name": "HTK 01 170",
+  "style": "Hardtekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 12,
+  "file": "012_htk_02.json",
+  "name": "HTK 02 175",
+  "style": "Hardtekk",
+  "tempo": 175.0
+ },
+ {
+  "number": 13,
+  "file": "013_htk_03.json",
+  "name": "HTK Drop2 03",
+  "style": "Hardtekk",
+  "tempo": 180.0
+ },
+ {
+  "number": 14,
+  "file": "014_htk_04.json",
+  "name": "HTK 04 185",
+  "style": "Hardtekk",
+  "tempo": 185.0
+ },
+ {
+  "number": 15,
+  "file": "015_htk_05.json",
+  "name": "HTK Build 05",
+  "style": "Hardtekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 16,
+  "file": "016_dkt_01.json",
+  "name": "DKT 01 160",
+  "style": "Dark Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 17,
+  "file": "017_dkt_02.json",
+  "name": "DKT 02 170",
+  "style": "Dark Tekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 18,
+  "file": "018_dkt_03.json",
+  "name": "DKT Drop2 03",
+  "style": "Dark Tekk",
+  "tempo": 175.0
+ },
+ {
+  "number": 19,
+  "file": "019_dkt_04.json",
+  "name": "DKT 04 160",
+  "style": "Dark Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 20,
+  "file": "020_dkt_05.json",
+  "name": "DKT Build 05",
+  "style": "Dark Tekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 21,
+  "file": "021_idt_01.json",
+  "name": "IDT 01 150",
+  "style": "Industrial Tekk",
+  "tempo": 150.0
+ },
+ {
+  "number": 22,
+  "file": "022_idt_02.json",
+  "name": "IDT 02 160",
+  "style": "Industrial Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 23,
+  "file": "023_idt_03.json",
+  "name": "IDT Drop2 03",
+  "style": "Industrial Tekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 24,
+  "file": "024_idt_04.json",
+  "name": "IDT 04 150",
+  "style": "Industrial Tekk",
+  "tempo": 150.0
+ },
+ {
+  "number": 25,
+  "file": "025_idt_05.json",
+  "name": "IDT Build 05",
+  "style": "Industrial Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 26,
+  "file": "026_mlt_01.json",
+  "name": "MLT 01 160",
+  "style": "Melodic Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 27,
+  "file": "027_mlt_02.json",
+  "name": "MLT 02 170",
+  "style": "Melodic Tekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 28,
+  "file": "028_mlt_03.json",
+  "name": "MLT Drop2 03",
+  "style": "Melodic Tekk",
+  "tempo": 175.0
+ },
+ {
+  "number": 29,
+  "file": "029_mlt_04.json",
+  "name": "MLT 04 160",
+  "style": "Melodic Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 30,
+  "file": "030_mlt_05.json",
+  "name": "MLT Build 05",
+  "style": "Melodic Tekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 31,
+  "file": "031_act_01.json",
+  "name": "ACT 01 150",
+  "style": "Acid Tekk",
+  "tempo": 150.0
+ },
+ {
+  "number": 32,
+  "file": "032_act_02.json",
+  "name": "ACT 02 160",
+  "style": "Acid Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 33,
+  "file": "033_act_03.json",
+  "name": "ACT Drop2 03",
+  "style": "Acid Tekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 34,
+  "file": "034_act_04.json",
+  "name": "ACT 04 150",
+  "style": "Acid Tekk",
+  "tempo": 150.0
+ },
+ {
+  "number": 35,
+  "file": "035_act_05.json",
+  "name": "ACT Build 05",
+  "style": "Acid Tekk",
+  "tempo": 160.0
+ },
+ {
+  "number": 36,
+  "file": "036_dst_01.json",
+  "name": "DST 01 175",
+  "style": "Distorted Tekk",
+  "tempo": 175.0
+ },
+ {
+  "number": 37,
+  "file": "037_dst_02.json",
+  "name": "DST 02 180",
+  "style": "Distorted Tekk",
+  "tempo": 180.0
+ },
+ {
+  "number": 38,
+  "file": "038_dst_03.json",
+  "name": "DST Drop2 03",
+  "style": "Distorted Tekk",
+  "tempo": 185.0
+ },
+ {
+  "number": 39,
+  "file": "039_dst_04.json",
+  "name": "DST 04 190",
+  "style": "Distorted Tekk",
+  "tempo": 190.0
+ },
+ {
+  "number": 40,
+  "file": "040_dst_05.json",
+  "name": "DST Build 05",
+  "style": "Distorted Tekk",
+  "tempo": 175.0
+ },
+ {
+  "number": 41,
+  "file": "041_fst_01.json",
+  "name": "FST 01 185",
+  "style": "Fast Tekk",
+  "tempo": 185.0
+ },
+ {
+  "number": 42,
+  "file": "042_fst_02.json",
+  "name": "FST 02 190",
+  "style": "Fast Tekk",
+  "tempo": 190.0
+ },
+ {
+  "number": 43,
+  "file": "043_fst_03.json",
+  "name": "FST Drop2 03",
+  "style": "Fast Tekk",
+  "tempo": 200.0
+ },
+ {
+  "number": 44,
+  "file": "044_fst_04.json",
+  "name": "FST 04 185",
+  "style": "Fast Tekk",
+  "tempo": 185.0
+ },
+ {
+  "number": 45,
+  "file": "045_fst_05.json",
+  "name": "FST Build 05",
+  "style": "Fast Tekk",
+  "tempo": 190.0
+ },
+ {
+  "number": 46,
+  "file": "046_frc_01.json",
+  "name": "FRC 01 200",
+  "style": "Frenchcore",
+  "tempo": 200.0
+ },
+ {
+  "number": 47,
+  "file": "047_frc_02.json",
+  "name": "FRC 02 210",
+  "style": "Frenchcore",
+  "tempo": 210.0
+ },
+ {
+  "number": 48,
+  "file": "048_frc_03.json",
+  "name": "FRC Drop2 03",
+  "style": "Frenchcore",
+  "tempo": 220.0
+ },
+ {
+  "number": 49,
+  "file": "049_frc_04.json",
+  "name": "FRC 04 210",
+  "style": "Frenchcore",
+  "tempo": 210.0
+ },
+ {
+  "number": 50,
+  "file": "050_frc_05.json",
+  "name": "FRC Build 05",
+  "style": "Frenchcore",
+  "tempo": 200.0
+ },
+ {
+  "number": 51,
+  "file": "051_hdc_01.json",
+  "name": "HDC 01 180",
+  "style": "Hardcore",
+  "tempo": 180.0
+ },
+ {
+  "number": 52,
+  "file": "052_hdc_02.json",
+  "name": "HDC 02 185",
+  "style": "Hardcore",
+  "tempo": 185.0
+ },
+ {
+  "number": 53,
+  "file": "053_hdc_03.json",
+  "name": "HDC Drop2 03",
+  "style": "Hardcore",
+  "tempo": 190.0
+ },
+ {
+  "number": 54,
+  "file": "054_hdc_04.json",
+  "name": "HDC 04 200",
+  "style": "Hardcore",
+  "tempo": 200.0
+ },
+ {
+  "number": 55,
+  "file": "055_hdc_05.json",
+  "name": "HDC Build 05",
+  "style": "Hardcore",
+  "tempo": 180.0
+ },
+ {
+  "number": 56,
+  "file": "056_exp_01.json",
+  "name": "EXP 01 150",
+  "style": "Experimental Tekk",
+  "tempo": 150.0
+ },
+ {
+  "number": 57,
+  "file": "057_exp_02.json",
+  "name": "EXP 02 170",
+  "style": "Experimental Tekk",
+  "tempo": 170.0
+ },
+ {
+  "number": 58,
+  "file": "058_exp_03.json",
+  "name": "EXP Drop2 03",
+  "style": "Experimental Tekk",
+  "tempo": 190.0
+ },
+ {
+  "number": 59,
+  "file": "059_exp_04.json",
+  "name": "EXP 04 150",
+  "style": "Experimental Tekk",
+  "tempo": 150.0
+ },
+ {
+  "number": 60,
+  "file": "060_exp_05.json",
+  "name": "EXP Build 05",
+  "style": "Experimental Tekk",
+  "tempo": 170.0
+ }
+]

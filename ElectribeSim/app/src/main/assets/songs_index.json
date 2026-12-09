@@ -1,0 +1,74 @@
+[
+ {
+  "file": "01_schwarzwald_tekk.json",
+  "name": "Schwarzwald Tekk",
+  "style": "Classic Tekk",
+  "tempo": 170
+ },
+ {
+  "file": "02_betonfabrik.json",
+  "name": "Betonfabrik",
+  "style": "Industrial Tekk",
+  "tempo": 160
+ },
+ {
+  "file": "03_kellerkind.json",
+  "name": "Kellerkind",
+  "style": "Underground Tekk",
+  "tempo": 175
+ },
+ {
+  "file": "04_nachtschicht.json",
+  "name": "Nachtschicht",
+  "style": "Hardtekk",
+  "tempo": 180
+ },
+ {
+  "file": "05_saure_milch.json",
+  "name": "Saure Milch",
+  "style": "Acid Tekk",
+  "tempo": 160
+ },
+ {
+  "file": "06_funkenflug.json",
+  "name": "Funkenflug",
+  "style": "Melodic Tekk",
+  "tempo": 170
+ },
+ {
+  "file": "07_rostiger_stahl.json",
+  "name": "Rostiger Stahl",
+  "style": "Distorted Tekk",
+  "tempo": 185
+ },
+ {
+  "file": "08_dunkelkammer.json",
+  "name": "Dunkelkammer",
+  "style": "Dark Tekk",
+  "tempo": 170
+ },
+ {
+  "file": "09_turbo_tekk.json",
+  "name": "Turbo Tekk",
+  "style": "Fast Tekk",
+  "tempo": 200
+ },
+ {
+  "file": "10_la_machine_folle.json",
+  "name": "La Machine Folle",
+  "style": "Frenchcore",
+  "tempo": 210
+ },
+ {
+  "file": "11_pulsar.json",
+  "name": "Pulsar",
+  "style": "Hardcore",
+  "tempo": 190
+ },
+ {
+  "file": "12_glitch_ritual.json",
+  "name": "Glitch Ritual",
+  "style": "Experimental Tekk",
+  "tempo": 175
+ }
+]

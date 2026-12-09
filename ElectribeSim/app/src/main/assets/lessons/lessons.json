@@ -1,0 +1,1282 @@
+{
+ "format": "electribesim-lessons",
+ "version": 1,
+ "lessons": [
+  {
+   "id": 1,
+   "title": {
+    "de": "Aufbau der Korg kennenlernen",
+    "en": "Getting to know the layout"
+   },
+   "text": {
+    "de": "Die electribe ist in Bereiche gegliedert: links Display, Transport und Touchpad, in der Mitte die Klangregler (Sample, Filter, Modulation, Amp/EG, Insert FX), unten die 16 Pads.",
+    "en": "The electribe is divided into areas: display, transport and touch pad on the left, the sound knobs (Sample, Filter, Modulation, Amp/EG, Insert FX) in the middle and the 16 pads at the bottom."
+   },
+   "highlight": [
+    "lcd",
+    "touchpad",
+    "sample",
+    "filter",
+    "modulation",
+    "insert_fx",
+    "pad1"
+   ],
+   "example": "CLT 01",
+   "steps": [
+    {
+     "instruction": {
+      "de": "Tippe auf Pad 1.",
+      "en": "Tap pad 1."
+     },
+     "expect": {
+      "type": "press",
+      "control": "pad1",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Drücke Play.",
+      "en": "Press Play."
+     },
+     "expect": {
+      "type": "press",
+      "control": "play",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Drücke Stop.",
+      "en": "Press Stop."
+     },
+     "expect": {
+      "type": "press",
+      "control": "stop",
+      "shift": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": {
+    "de": "Alle Tasten kennenlernen",
+    "en": "All buttons"
+   },
+   "text": {
+    "de": "Funktionstasten wählen Modi (Trigger, Sequencer, Keyboard, Chord, Step Jump, Pattern Set). Shift ruft Zweitfunktionen auf.",
+    "en": "Function buttons choose modes (Trigger, Sequencer, Keyboard, Chord, Step Jump, Pattern Set). Shift reaches secondary functions."
+   },
+   "highlight": [
+    "trigger",
+    "sequencer",
+    "keyboard",
+    "chord",
+    "step_jump",
+    "pattern_set",
+    "shift"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke Trigger.",
+      "en": "Press Trigger."
+     },
+     "expect": {
+      "type": "press",
+      "control": "trigger",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Drücke Sequencer.",
+      "en": "Press Sequencer."
+     },
+     "expect": {
+      "type": "press",
+      "control": "sequencer",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Drücke Keyboard.",
+      "en": "Press Keyboard."
+     },
+     "expect": {
+      "type": "press",
+      "control": "keyboard",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Zurück zu Trigger.",
+      "en": "Back to Trigger."
+     },
+     "expect": {
+      "type": "press",
+      "control": "trigger",
+      "shift": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": {
+    "de": "Alle Drehregler kennenlernen",
+    "en": "All knobs"
+   },
+   "text": {
+    "de": "Große graue Regler wählen den Klangbaustein, kleine Regler formen ihn. Ziehe einen Regler senkrecht nach oben oder unten.",
+    "en": "Large grey knobs select the building block, small knobs shape it. Drag a knob vertically."
+   },
+   "highlight": [
+    "sample",
+    "pitch_glide",
+    "filter",
+    "resonance",
+    "level"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drehe den Filter-Regler.",
+      "en": "Turn the Filter knob."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "filter",
+      "param": "cutoff"
+     }
+    },
+    {
+     "instruction": {
+      "de": "Drehe Resonance.",
+      "en": "Turn Resonance."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "resonance",
+      "param": "resonance"
+     }
+    },
+    {
+     "instruction": {
+      "de": "Drehe Level.",
+      "en": "Turn Level."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "level",
+      "param": "level"
+     }
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": {
+    "de": "LCD-Display verstehen",
+    "en": "Understanding the LCD"
+   },
+   "text": {
+    "de": "Oben: Tempo. Mitte: Pattern-Nummer und -Name. Unten: Part, Parameter und Wert. Beim Drehen zeigt das Display den Parameter.",
+    "en": "Top: tempo. Middle: pattern number and name. Bottom: part, parameter and value. Turning a knob shows its value."
+   },
+   "highlight": [
+    "lcd",
+    "value"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drehe den Value-Regler, um ein anderes Pattern zu wählen.",
+      "en": "Turn the value dial to choose another pattern."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "value"
+     }
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": {
+    "de": "Samples auswählen",
+    "en": "Selecting samples"
+   },
+   "text": {
+    "de": "Der Sample-Regler wählt das Sample des aktuellen Parts (001-500 Werkssamples, ab 501 eigene).",
+    "en": "The Sample knob selects the sample of the current part (001-500 factory, 501+ user)."
+   },
+   "highlight": [
+    "sample",
+    "lcd"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Wähle mit dem Sample-Regler ein anderes Kick-Sample (1-160).",
+      "en": "Pick another kick sample (1-160) with the Sample knob."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "sample",
+      "param": "sample",
+      "min": 1,
+      "max": 160
+     }
+    },
+    {
+     "instruction": {
+      "de": "Höre es dir auf Pad 1 an.",
+      "en": "Listen on pad 1."
+     },
+     "expect": {
+      "type": "press",
+      "control": "pad1",
+      "shift": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": {
+    "de": "Parts auswählen",
+    "en": "Selecting parts"
+   },
+   "text": {
+    "de": "Im Trigger-Modus spielt jedes Pad seinen Part. Mit < Part / Part > oder Shift+Pad wählst du den Part, den die Regler bearbeiten.",
+    "en": "In Trigger mode each pad plays its part. Use < Part / Part > or Shift+pad to choose the part the knobs edit."
+   },
+   "highlight": [
+    "part_prev",
+    "part_next",
+    "pad3"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke Part >.",
+      "en": "Press Part >."
+     },
+     "expect": {
+      "type": "press",
+      "control": "part_next",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Halte Shift und tippe Pad 3.",
+      "en": "Hold Shift and tap pad 3."
+     },
+     "expect": {
+      "type": "press",
+      "control": "pad3",
+      "shift": true
+     }
+    },
+    {
+     "instruction": {
+      "de": "Part 3 ist jetzt gewählt.",
+      "en": "Part 3 is now selected."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "current_part",
+      "value": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": {
+    "de": "Erstes Kick-Pattern erstellen",
+    "en": "First kick pattern"
+   },
+   "text": {
+    "de": "Im Sequencer-Modus sind die 16 Pads die 16 Steps. Setze die Kick auf 1, 5, 9 und 13 (four-on-the-floor).",
+    "en": "In Sequencer mode the 16 pads are the 16 steps. Place the kick on 1, 5, 9 and 13 (four on the floor)."
+   },
+   "highlight": [
+    "sequencer",
+    "pad1",
+    "pad5",
+    "pad9",
+    "pad13"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke Sequencer.",
+      "en": "Press Sequencer."
+     },
+     "expect": {
+      "type": "press",
+      "control": "sequencer",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Aktiviere die Steps 1, 5, 9 und 13 für Part 1.",
+      "en": "Turn on steps 1, 5, 9 and 13 of part 1."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "steps_on",
+      "part": 1,
+      "steps": [
+       1,
+       5,
+       9,
+       13
+      ]
+     }
+    },
+    {
+     "instruction": {
+      "de": "Drücke Play.",
+      "en": "Press Play."
+     },
+     "expect": {
+      "type": "press",
+      "control": "play",
+      "shift": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": {
+    "de": "BPM einstellen",
+    "en": "Setting the tempo"
+   },
+   "text": {
+    "de": "Halte Shift und drehe den Value-Regler oder tippe Tap im Takt. Tekk liegt meist zwischen 150 und 190 BPM.",
+    "en": "Hold Shift and turn the value dial, or tap Tap in time. Tekk is usually 150-190 BPM."
+   },
+   "highlight": [
+    "tap",
+    "value",
+    "shift"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Stelle das Tempo auf 165-180 BPM.",
+      "en": "Set the tempo to 165-180 BPM."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "tempo_range",
+      "min": 165,
+      "max": 180
+     }
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "title": {
+    "de": "Hi-Hats hinzufügen",
+    "en": "Adding hi-hats"
+   },
+   "text": {
+    "de": "Wähle Part 7 (Closed Hat) und setze Offbeats: Steps 3, 7, 11, 15.",
+    "en": "Select part 7 (closed hat) and set off-beats: steps 3, 7, 11, 15."
+   },
+   "highlight": [
+    "pad7",
+    "sequencer"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Steps 3, 7, 11, 15 auf Part 7.",
+      "en": "Steps 3, 7, 11, 15 on part 7."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "steps_on",
+      "part": 7,
+      "steps": [
+       3,
+       7,
+       11,
+       15
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "title": {
+    "de": "Bassline erstellen",
+    "en": "Creating a bassline"
+   },
+   "text": {
+    "de": "Die typische Tekk-Bassline sitzt auf dem Offbeat zwischen den Kicks. Wähle Part 3 und setze 3, 7, 11, 15.",
+    "en": "The typical tekk bass sits on the off-beat between kicks. Select part 3 and set 3, 7, 11, 15."
+   },
+   "highlight": [
+    "pad3",
+    "sequencer"
+   ],
+   "example": "CLT 02",
+   "steps": [
+    {
+     "instruction": {
+      "de": "Steps 3, 7, 11, 15 auf Part 3.",
+      "en": "Steps 3, 7, 11, 15 on part 3."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "steps_on",
+      "part": 3,
+      "steps": [
+       3,
+       7,
+       11,
+       15
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "title": {
+    "de": "Pitch verändern",
+    "en": "Changing pitch"
+   },
+   "text": {
+    "de": "Pitch/Glide verändert die Tonhöhe in Halbtönen, mit Shift die Glide-Zeit.",
+    "en": "Pitch/Glide changes the pitch in semitones; with Shift it sets the glide time."
+   },
+   "highlight": [
+    "pitch_glide"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Stimme die Kick um -2 bis -5 Halbtöne tiefer.",
+      "en": "Tune the kick down by -2 to -5 semitones."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "pitch_glide",
+      "param": "pitch",
+      "min": -5,
+      "max": -2
+     }
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "title": {
+    "de": "Filter verwenden",
+    "en": "Using the filter"
+   },
+   "text": {
+    "de": "LPF lässt Tiefen durch, HPF Höhen, BPF ein Band. Der Filter-Regler setzt die Cutoff-Frequenz.",
+    "en": "LPF passes lows, HPF passes highs, BPF a band. The Filter knob sets the cutoff."
+   },
+   "highlight": [
+    "filter",
+    "lpf",
+    "hpf",
+    "bpf"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Wähle HPF.",
+      "en": "Select HPF."
+     },
+     "expect": {
+      "type": "press",
+      "control": "hpf",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Öffne/schließe den Filter.",
+      "en": "Sweep the filter."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "filter",
+      "param": "cutoff"
+     }
+    },
+    {
+     "instruction": {
+      "de": "Zurück zu LPF.",
+      "en": "Back to LPF."
+     },
+     "expect": {
+      "type": "press",
+      "control": "lpf",
+      "shift": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "title": {
+    "de": "Resonance einstellen",
+    "en": "Setting resonance"
+   },
+   "text": {
+    "de": "Resonance betont die Cutoff-Frequenz - für Acid-Sounds hoch einstellen.",
+    "en": "Resonance emphasises the cutoff frequency - set it high for acid sounds."
+   },
+   "highlight": [
+    "resonance"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Stelle Resonance über 90.",
+      "en": "Set resonance above 90."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "resonance",
+      "param": "resonance",
+      "min": 90,
+      "max": 127
+     }
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "title": {
+    "de": "Distortion verwenden",
+    "en": "Using distortion"
+   },
+   "text": {
+    "de": "Verzerrung kommt bei der electribe aus dem Insert FX. Wähle mit dem Insert-FX-Regler 'Distortion' und schalte IFX On.",
+    "en": "On the electribe distortion comes from the insert effect. Choose 'Distortion' with the Insert FX knob and switch IFX On."
+   },
+   "highlight": [
+    "insert_fx",
+    "ifx_on",
+    "ifx_edit"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Wähle IFX-Typ 4-9 (Drive bis Fold Back).",
+      "en": "Choose IFX type 4-9 (Drive to Fold Back)."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "insert_fx",
+      "param": "ifxType",
+      "min": 4,
+      "max": 9
+     }
+    },
+    {
+     "instruction": {
+      "de": "Schalte IFX On.",
+      "en": "Switch IFX On."
+     },
+     "expect": {
+      "type": "press",
+      "control": "ifx_on",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Erhöhe den Edit-Regler.",
+      "en": "Raise the Edit knob."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "ifx_edit",
+      "param": "ifxEdit"
+     }
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "title": {
+    "de": "Insert FX verwenden",
+    "en": "Using insert effects"
+   },
+   "text": {
+    "de": "Jeder Part hat einen eigenen Insert-Effekt (38 Typen). Probiere Delay auf der Clap.",
+    "en": "Every part has its own insert effect (38 types). Try a delay on the clap."
+   },
+   "highlight": [
+    "insert_fx",
+    "ifx_on"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Wähle einen Delay-Typ (27-29).",
+      "en": "Choose a delay type (27-29)."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "insert_fx",
+      "param": "ifxType",
+      "min": 27,
+      "max": 29
+     }
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "title": {
+    "de": "Master FX verwenden",
+    "en": "Using master effects"
+   },
+   "text": {
+    "de": "Master FX wirkt auf alle Parts mit MFX Send. Drücke Master FX und streiche über das Touchpad.",
+    "en": "The master effect processes all parts with MFX Send. Press Master FX and swipe the touch pad."
+   },
+   "highlight": [
+    "master_fx",
+    "touchpad",
+    "mfx_hold"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke Master FX.",
+      "en": "Press Master FX."
+     },
+     "expect": {
+      "type": "press",
+      "control": "master_fx",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Berühre das Touchpad während das Pattern läuft.",
+      "en": "Touch the pad while the pattern plays."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "touchpad_used"
+     }
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "title": {
+    "de": "XY-Touchpad bedienen",
+    "en": "Using the XY touch pad"
+   },
+   "text": {
+    "de": "X und Y steuern zwei Parameter gleichzeitig. MFX Hold hält den Effekt nach dem Loslassen.",
+    "en": "X and Y control two parameters at once. MFX Hold keeps the effect after you lift your finger."
+   },
+   "highlight": [
+    "touchpad",
+    "mfx_hold"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke MFX Hold.",
+      "en": "Press MFX Hold."
+     },
+     "expect": {
+      "type": "press",
+      "control": "mfx_hold",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Berühre das Touchpad.",
+      "en": "Touch the pad."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "touchpad_used"
+     }
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "title": {
+    "de": "Keyboard-Modus verwenden",
+    "en": "Keyboard mode"
+   },
+   "text": {
+    "de": "Im Keyboard-Modus spielen die Pads Töne der eingestellten Tonleiter.",
+    "en": "In Keyboard mode the pads play notes of the selected scale."
+   },
+   "highlight": [
+    "keyboard"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke Keyboard.",
+      "en": "Press Keyboard."
+     },
+     "expect": {
+      "type": "press",
+      "control": "keyboard",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Spiele Pad 1.",
+      "en": "Play pad 1."
+     },
+     "expect": {
+      "type": "press",
+      "control": "pad1",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Spiele Pad 9 (eine Oktave höher).",
+      "en": "Play pad 9 (an octave higher)."
+     },
+     "expect": {
+      "type": "press",
+      "control": "pad9",
+      "shift": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "title": {
+    "de": "Chord-Modus verwenden",
+    "en": "Chord mode"
+   },
+   "text": {
+    "de": "Im Chord-Modus spielt jedes Pad einen Akkord aus der Tonleiter.",
+    "en": "In Chord mode each pad plays a chord built from the scale."
+   },
+   "highlight": [
+    "chord"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke Chord.",
+      "en": "Press Chord."
+     },
+     "expect": {
+      "type": "press",
+      "control": "chord",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Spiele einen Akkord.",
+      "en": "Play a chord."
+     },
+     "expect": {
+      "type": "press",
+      "control": "pad1",
+      "shift": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "title": {
+    "de": "Step Jump verwenden",
+    "en": "Step Jump"
+   },
+   "text": {
+    "de": "Step Jump springt bei laufendem Pattern sofort zu einem Step - ideal für Stotter-Effekte.",
+    "en": "Step Jump jumps to a step while the pattern plays - great for stutter tricks."
+   },
+   "highlight": [
+    "step_jump"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke Step Jump.",
+      "en": "Press Step Jump."
+     },
+     "expect": {
+      "type": "press",
+      "control": "step_jump",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Tippe Pad 9.",
+      "en": "Tap pad 9."
+     },
+     "expect": {
+      "type": "press",
+      "control": "pad9",
+      "shift": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "title": {
+    "de": "Gate Arpeggiator verwenden",
+    "en": "Gate arpeggiator"
+   },
+   "text": {
+    "de": "Gate Arp spielt den Part rhythmisch zerhackt im Tempo, gesteuert über das Touchpad.",
+    "en": "Gate Arp retriggers the part rhythmically in time, played from the touch pad."
+   },
+   "highlight": [
+    "gate_arp",
+    "touchpad"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke Gate Arp.",
+      "en": "Press Gate Arp."
+     },
+     "expect": {
+      "type": "press",
+      "control": "gate_arp",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Spiele auf dem Touchpad.",
+      "en": "Play the touch pad."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "touchpad_used"
+     }
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "title": {
+    "de": "Motion Sequencing aufnehmen",
+    "en": "Recording motion sequences"
+   },
+   "text": {
+    "de": "Bei laufendem Pattern Rec drücken und einen Regler drehen - die Bewegung wird pro Step gespeichert.",
+    "en": "Press Rec while the pattern plays and turn a knob - the movement is stored per step."
+   },
+   "highlight": [
+    "rec",
+    "filter"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Starte das Pattern.",
+      "en": "Start the pattern."
+     },
+     "expect": {
+      "type": "press",
+      "control": "play",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Drücke Rec.",
+      "en": "Press Rec."
+     },
+     "expect": {
+      "type": "press",
+      "control": "rec",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Drehe den Filter während einer Runde.",
+      "en": "Turn the filter during one loop."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "filter",
+      "param": "cutoff"
+     }
+    },
+    {
+     "instruction": {
+      "de": "Motion für Cutoff wurde aufgenommen.",
+      "en": "Cutoff motion was recorded."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "motion_recorded",
+      "param": "cutoff"
+     }
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "title": {
+    "de": "Parts stummschalten",
+    "en": "Muting parts"
+   },
+   "text": {
+    "de": "Halte Part Mute und tippe die Pads der Parts, die stumm sein sollen.",
+    "en": "Hold Part Mute and tap the pads of the parts you want to mute."
+   },
+   "highlight": [
+    "part_mute"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke Part Mute.",
+      "en": "Press Part Mute."
+     },
+     "expect": {
+      "type": "press",
+      "control": "part_mute",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Schalte Part 7 stumm.",
+      "en": "Mute part 7."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "part_muted",
+      "part": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "title": {
+    "de": "Patterns speichern",
+    "en": "Saving patterns"
+   },
+   "text": {
+    "de": "Write drücken, Ziel wählen, mit Write bestätigen. Ohne Speichern geht die Bearbeitung beim Wechsel verloren.",
+    "en": "Press Write, choose the destination and confirm with Write. Edits are lost on pattern change if not written."
+   },
+   "highlight": [
+    "write"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Drücke Write.",
+      "en": "Press Write."
+     },
+     "expect": {
+      "type": "press",
+      "control": "write",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Bestätige mit Write.",
+      "en": "Confirm with Write."
+     },
+     "expect": {
+      "type": "press",
+      "control": "write",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Pattern gespeichert.",
+      "en": "Pattern saved."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "pattern_saved"
+     }
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "title": {
+    "de": "Patterns wechseln",
+    "en": "Switching patterns"
+   },
+   "text": {
+    "de": "Drehe den Value-Regler: bei laufender Wiedergabe wechselt das Pattern am Ende des aktuellen Patterns.",
+    "en": "Turn the value dial: during playback the pattern changes at the end of the current one."
+   },
+   "highlight": [
+    "value"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Wähle das nächste Pattern.",
+      "en": "Select the next pattern."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "value"
+     }
+    },
+    {
+     "instruction": {
+      "de": "Warte auf den Wechsel.",
+      "en": "Wait for the switch."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "pattern_changed"
+     }
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "title": {
+    "de": "Pattern-Chaining verwenden",
+    "en": "Pattern chaining"
+   },
+   "text": {
+    "de": "Seit Firmware 2.0 kann jedes Pattern ein Folgepattern (Chain To) und Wiederholungen haben. Chain muss in den Global-Einstellungen aktiv sein.",
+    "en": "Since firmware 2.0 every pattern can chain to another pattern with repeats. Chaining must be enabled globally."
+   },
+   "highlight": [
+    "menu_enter",
+    "value"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Öffne das Menü.",
+      "en": "Open the menu."
+     },
+     "expect": {
+      "type": "press",
+      "control": "menu_enter",
+      "shift": false
+     }
+    },
+    {
+     "instruction": {
+      "de": "Setze Chain To auf ein anderes Pattern.",
+      "en": "Set Chain To to another pattern."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "chain_set"
+     }
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "title": {
+    "de": "Hardtekk-Kick erstellen",
+    "en": "Building a hardtekk kick"
+   },
+   "text": {
+    "de": "Wähle eine Distorted Kick (51-80), stimme sie mit Pitch, setze Hard Clip als IFX und schneide die Tiefen nicht ab.",
+    "en": "Choose a distorted kick (51-80), tune it with Pitch, add Hard Clip as IFX and keep the low end."
+   },
+   "highlight": [
+    "sample",
+    "pitch_glide",
+    "insert_fx"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Sample 51-80 wählen.",
+      "en": "Choose sample 51-80."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "sample",
+      "param": "sample",
+      "min": 51,
+      "max": 80
+     }
+    },
+    {
+     "instruction": {
+      "de": "IFX Hard Clip (8) wählen.",
+      "en": "Choose IFX Hard Clip (8)."
+     },
+     "expect": {
+      "type": "knob",
+      "control": "insert_fx",
+      "param": "ifxType",
+      "min": 8,
+      "max": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "title": {
+    "de": "Einen Tekk-Drop erstellen",
+    "en": "Creating a tekk drop"
+   },
+   "text": {
+    "de": "Ein Drop braucht Kick, Offbeat-Bass, Clap auf 2 und 4 und eine Screech-Melodie. Lade das Beispiel und schalte Parts nacheinander ein.",
+    "en": "A drop needs kick, off-beat bass, clap on 2 and 4 and a screech riff. Load the example and unmute parts one by one."
+   },
+   "highlight": [
+    "part_mute",
+    "pad1",
+    "pad3",
+    "pad5",
+    "pad11"
+   ],
+   "example": "HTK 01",
+   "steps": [
+    {
+     "instruction": {
+      "de": "Schalte Part 11 (Screech) ein.",
+      "en": "Unmute part 11 (screech)."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "part_unmuted",
+      "part": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "title": {
+    "de": "Eine Live-Performance spielen",
+    "en": "Playing live"
+   },
+   "text": {
+    "de": "Kombiniere Part Mute, Master FX (Beat Repeat, Tape Stop) und Patternwechsel.",
+    "en": "Combine part mute, master effects (beat repeat, tape stop) and pattern changes."
+   },
+   "highlight": [
+    "part_mute",
+    "touchpad",
+    "value"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Nutze Beat Repeat auf dem Touchpad.",
+      "en": "Use beat repeat on the pad."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "touchpad_used"
+     }
+    },
+    {
+     "instruction": {
+      "de": "Wechsle das Pattern.",
+      "en": "Change pattern."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "pattern_changed"
+     }
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "title": {
+    "de": "Einen vollständigen Track produzieren",
+    "en": "Producing a full track"
+   },
+   "text": {
+    "de": "Baue Intro, Build-up, Drop, Break, Build-up 2, Drop 2 und Outro als Patterns und verkette sie.",
+    "en": "Build intro, build-up, drop, break, build-up 2, drop 2 and outro as patterns and chain them."
+   },
+   "highlight": [
+    "write",
+    "value",
+    "menu_enter"
+   ],
+   "example": null,
+   "steps": [
+    {
+     "instruction": {
+      "de": "Speichere mindestens 3 Patterns.",
+      "en": "Write at least 3 patterns."
+     },
+     "expect": {
+      "type": "state",
+      "condition": "patterns_written",
+      "count": 3
+     }
+    }
+   ]
+  }
+ ]
+}

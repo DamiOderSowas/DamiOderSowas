@@ -1,0 +1,12 @@
+ElectribeSim Factory Tekk Bank
+==============================
+
+All audio files in this folder were synthesized from scratch by the scripts in
+tools/ (generate_*.py) using oscillators, noise, envelopes, filters and
+distortion written for this project. No recordings, no third party samples,
+no Korg factory samples, no extracted song material and no recorded or cloned
+human voice were used (vocal shots are produced by a formant synthesizer).
+
+To the extent possible under law, the authors have waived all copyright and
+related or neighboring rights to these sounds:
+CC0 1.0 Universal - https://creativecommons.org/publicdomain/zero/1.0/

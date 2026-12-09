@@ -1,0 +1,8300 @@
+{
+ "format": "electribesim-song",
+ "version": 1,
+ "name": "Betonfabrik",
+ "style": "Industrial Tekk",
+ "tempo": 160,
+ "patterns": [
+  {
+   "format": "electribesim-pattern",
+   "version": 1,
+   "name": "Betonfabri Intro",
+   "style": "Industrial Tekk",
+   "tempo": 160.0,
+   "swing": 0,
+   "length": 4,
+   "beat": "16",
+   "key": 5,
+   "scale": 6,
+   "chordSet": 2,
+   "gateArp": 1,
+   "mfxType": 17,
+   "mfxHold": false,
+   "alt1314": false,
+   "alt1516": false,
+   "grooveType": 0,
+   "grooveDepth": 0,
+   "chainTo": -1,
+   "chainRepeat": 1,
+   "parts": [
+    {
+     "sample": 114,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 118,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 6,
+     "ifxEdit": 40,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 1,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 8,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 16,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 20,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 24,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 28,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 32,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 36,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 40,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 44,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 48,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 52,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 56,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 60,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 90,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "HPF",
+     "cutoff": 110,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 80,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 200,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 96,
+     "resonance": 20,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 96,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 1,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 5,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 9,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 13,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 17,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 21,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 25,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 29,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 33,
+       "v": 100,
+       "g": 96,
+       "n": [
+        53
+       ]
+      },
+      {
+       "s": 37,
+       "v": 100,
+       "g": 96,
+       "n": [
+        53
+       ]
+      },
+      {
+       "s": 41,
+       "v": 100,
+       "g": 96,
+       "n": [
+        53
+       ]
+      },
+      {
+       "s": 45,
+       "v": 100,
+       "g": 96,
+       "n": [
+        53
+       ]
+      },
+      {
+       "s": 49,
+       "v": 100,
+       "g": 96,
+       "n": [
+        55
+       ]
+      },
+      {
+       "s": 53,
+       "v": 100,
+       "g": 96,
+       "n": [
+        55
+       ]
+      },
+      {
+       "s": 57,
+       "v": 100,
+       "g": 96,
+       "n": [
+        55
+       ]
+      },
+      {
+       "s": 61,
+       "v": 100,
+       "g": 96,
+       "n": [
+        55
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 211,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 289,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 92,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 293,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 85,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 30,
+     "ifxEdit": 40,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 249,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 120,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 78,
+     "pan": -12,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 270,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 72,
+     "pan": 14,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 2,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 6,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 10,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 14,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 18,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 22,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 26,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 30,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 34,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 38,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 42,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 46,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 50,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 54,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 58,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 62,
+       "v": 100,
+       "g": 60
+      }
+     ]
+    },
+    {
+     "sample": 306,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 60,
+     "pan": 20,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 318,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 70,
+     "pan": -25,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 27,
+     "ifxEdit": 50,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 333,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 362,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 390,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 427,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 460,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 484,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    }
+   ],
+   "motion": []
+  },
+  {
+   "format": "electribesim-pattern",
+   "version": 1,
+   "name": "Betonfabri Build-up",
+   "style": "Industrial Tekk",
+   "tempo": 160.0,
+   "swing": 0,
+   "length": 4,
+   "beat": "16",
+   "key": 5,
+   "scale": 6,
+   "chordSet": 2,
+   "gateArp": 2,
+   "mfxType": 17,
+   "mfxHold": false,
+   "alt1314": false,
+   "alt1516": false,
+   "grooveType": 0,
+   "grooveDepth": 0,
+   "chainTo": -1,
+   "chainRepeat": 1,
+   "parts": [
+    {
+     "sample": 103,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 118,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 6,
+     "ifxEdit": 50,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 1,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 4,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 8,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 12,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 16,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 20,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 24,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 28,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 32,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 36,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 40,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 44,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 48,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 50,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 52,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 54,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 56,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 58,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 60,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 62,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 99,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "HPF",
+     "cutoff": 110,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 80,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 194,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 96,
+     "resonance": 20,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 96,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 1,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 5,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 9,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 13,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 17,
+       "v": 100,
+       "g": 96,
+       "n": [
+        66
+       ]
+      },
+      {
+       "s": 21,
+       "v": 100,
+       "g": 96,
+       "n": [
+        66
+       ]
+      },
+      {
+       "s": 25,
+       "v": 100,
+       "g": 96,
+       "n": [
+        66
+       ]
+      },
+      {
+       "s": 29,
+       "v": 100,
+       "g": 96,
+       "n": [
+        66
+       ]
+      },
+      {
+       "s": 33,
+       "v": 100,
+       "g": 96,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 37,
+       "v": 100,
+       "g": 96,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 41,
+       "v": 100,
+       "g": 96,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 45,
+       "v": 100,
+       "g": 96,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 49,
+       "v": 100,
+       "g": 96,
+       "n": [
+        59
+       ]
+      },
+      {
+       "s": 53,
+       "v": 100,
+       "g": 96,
+       "n": [
+        59
+       ]
+      },
+      {
+       "s": 57,
+       "v": 100,
+       "g": 96,
+       "n": [
+        59
+       ]
+      },
+      {
+       "s": 61,
+       "v": 100,
+       "g": 96,
+       "n": [
+        59
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 218,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 288,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 92,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 298,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 85,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 30,
+     "ifxEdit": 40,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 60,
+       "g": 40,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 4,
+       "v": 63,
+       "g": 40,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 8,
+       "v": 67,
+       "g": 40,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 12,
+       "v": 71,
+       "g": 40,
+       "n": [
+        62
+       ]
+      },
+      {
+       "s": 16,
+       "v": 75,
+       "g": 40,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 20,
+       "v": 78,
+       "g": 40,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 24,
+       "v": 82,
+       "g": 40,
+       "n": [
+        64
+       ]
+      },
+      {
+       "s": 28,
+       "v": 86,
+       "g": 40,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 32,
+       "v": 90,
+       "g": 40,
+       "n": [
+        66
+       ]
+      },
+      {
+       "s": 34,
+       "v": 91,
+       "g": 40,
+       "n": [
+        66
+       ]
+      },
+      {
+       "s": 36,
+       "v": 93,
+       "g": 40,
+       "n": [
+        66
+       ]
+      },
+      {
+       "s": 38,
+       "v": 95,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 40,
+       "v": 97,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 42,
+       "v": 99,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 44,
+       "v": 101,
+       "g": 40,
+       "n": [
+        68
+       ]
+      },
+      {
+       "s": 46,
+       "v": 103,
+       "g": 40,
+       "n": [
+        68
+       ]
+      },
+      {
+       "s": 48,
+       "v": 105,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 49,
+       "v": 105,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 50,
+       "v": 106,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 51,
+       "v": 107,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 52,
+       "v": 108,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 53,
+       "v": 109,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 54,
+       "v": 110,
+       "g": 40,
+       "n": [
+        70
+       ]
+      },
+      {
+       "s": 55,
+       "v": 111,
+       "g": 40,
+       "n": [
+        70
+       ]
+      },
+      {
+       "s": 56,
+       "v": 112,
+       "g": 40,
+       "n": [
+        70
+       ]
+      },
+      {
+       "s": 57,
+       "v": 113,
+       "g": 40,
+       "n": [
+        70
+       ]
+      },
+      {
+       "s": 58,
+       "v": 114,
+       "g": 40,
+       "n": [
+        70
+       ]
+      },
+      {
+       "s": 59,
+       "v": 115,
+       "g": 40,
+       "n": [
+        71
+       ]
+      },
+      {
+       "s": 60,
+       "v": 116,
+       "g": 40,
+       "n": [
+        71
+       ]
+      },
+      {
+       "s": 61,
+       "v": 117,
+       "g": 40,
+       "n": [
+        71
+       ]
+      },
+      {
+       "s": 62,
+       "v": 118,
+       "g": 40,
+       "n": [
+        71
+       ]
+      },
+      {
+       "s": 63,
+       "v": 119,
+       "g": 40,
+       "n": [
+        71
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 250,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 120,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 78,
+     "pan": -12,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 1,
+       "v": 62,
+       "g": 30
+      },
+      {
+       "s": 2,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 3,
+       "v": 60,
+       "g": 30
+      },
+      {
+       "s": 4,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 5,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 6,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 7,
+       "v": 60,
+       "g": 30
+      },
+      {
+       "s": 8,
+       "v": 56,
+       "g": 30
+      },
+      {
+       "s": 9,
+       "v": 74,
+       "g": 30
+      },
+      {
+       "s": 10,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 11,
+       "v": 67,
+       "g": 30
+      },
+      {
+       "s": 12,
+       "v": 78,
+       "g": 30
+      },
+      {
+       "s": 13,
+       "v": 79,
+       "g": 30
+      },
+      {
+       "s": 14,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 15,
+       "v": 68,
+       "g": 30
+      },
+      {
+       "s": 16,
+       "v": 63,
+       "g": 30
+      },
+      {
+       "s": 17,
+       "v": 69,
+       "g": 30
+      },
+      {
+       "s": 18,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 19,
+       "v": 77,
+       "g": 30
+      },
+      {
+       "s": 20,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 21,
+       "v": 76,
+       "g": 30
+      },
+      {
+       "s": 22,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 23,
+       "v": 66,
+       "g": 30
+      },
+      {
+       "s": 24,
+       "v": 70,
+       "g": 30
+      },
+      {
+       "s": 25,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 26,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 27,
+       "v": 78,
+       "g": 30
+      },
+      {
+       "s": 28,
+       "v": 63,
+       "g": 30
+      },
+      {
+       "s": 29,
+       "v": 69,
+       "g": 30
+      },
+      {
+       "s": 30,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 31,
+       "v": 65,
+       "g": 30
+      },
+      {
+       "s": 32,
+       "v": 79,
+       "g": 30
+      },
+      {
+       "s": 33,
+       "v": 69,
+       "g": 30
+      },
+      {
+       "s": 34,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 35,
+       "v": 66,
+       "g": 30
+      },
+      {
+       "s": 36,
+       "v": 57,
+       "g": 30
+      },
+      {
+       "s": 37,
+       "v": 70,
+       "g": 30
+      },
+      {
+       "s": 38,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 39,
+       "v": 70,
+       "g": 30
+      },
+      {
+       "s": 40,
+       "v": 75,
+       "g": 30
+      },
+      {
+       "s": 41,
+       "v": 63,
+       "g": 30
+      },
+      {
+       "s": 42,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 43,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 44,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 45,
+       "v": 74,
+       "g": 30
+      },
+      {
+       "s": 46,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 47,
+       "v": 63,
+       "g": 30
+      },
+      {
+       "s": 48,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 49,
+       "v": 62,
+       "g": 30
+      },
+      {
+       "s": 50,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 51,
+       "v": 66,
+       "g": 30
+      },
+      {
+       "s": 52,
+       "v": 75,
+       "g": 30
+      },
+      {
+       "s": 53,
+       "v": 74,
+       "g": 30
+      },
+      {
+       "s": 54,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 55,
+       "v": 80,
+       "g": 30
+      },
+      {
+       "s": 56,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 57,
+       "v": 58,
+       "g": 30
+      },
+      {
+       "s": 58,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 59,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 60,
+       "v": 79,
+       "g": 30
+      },
+      {
+       "s": 61,
+       "v": 57,
+       "g": 30
+      },
+      {
+       "s": 62,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 63,
+       "v": 78,
+       "g": 30
+      }
+     ]
+    },
+    {
+     "sample": 274,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 72,
+     "pan": 14,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 308,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 60,
+     "pan": 20,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 317,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 70,
+     "pan": -25,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 27,
+     "ifxEdit": 50,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 347,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 361,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 379,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 425,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 436,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 80,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 100,
+       "g": "TIE"
+      }
+     ]
+    },
+    {
+     "sample": 482,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    }
+   ],
+   "motion": [
+    {
+     "part": 2,
+     "param": "cutoff",
+     "smooth": true,
+     "values": [
+      40,
+      41,
+      42,
+      44,
+      45,
+      46,
+      48,
+      49,
+      51,
+      52,
+      53,
+      55,
+      56,
+      57,
+      59,
+      60,
+      62,
+      63,
+      64,
+      66,
+      67,
+      69,
+      70,
+      71,
+      73,
+      74,
+      75,
+      77,
+      78,
+      80,
+      81,
+      82,
+      84,
+      85,
+      86,
+      88,
+      89,
+      91,
+      92,
+      93,
+      95,
+      96,
+      98,
+      99,
+      100,
+      102,
+      103,
+      104,
+      106,
+      107,
+      109,
+      110,
+      111,
+      113,
+      114,
+      115,
+      117,
+      118,
+      120,
+      121,
+      122,
+      124,
+      125,
+      127
+     ]
+    },
+    {
+     "part": 6,
+     "param": "level",
+     "smooth": true,
+     "values": [
+      40,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "format": "electribesim-pattern",
+   "version": 1,
+   "name": "Betonfabri Drop 1",
+   "style": "Industrial Tekk",
+   "tempo": 160.0,
+   "swing": 0,
+   "length": 4,
+   "beat": "16",
+   "key": 5,
+   "scale": 6,
+   "chordSet": 2,
+   "gateArp": 3,
+   "mfxType": 17,
+   "mfxHold": false,
+   "alt1314": false,
+   "alt1516": false,
+   "grooveType": 0,
+   "grooveDepth": 0,
+   "chainTo": -1,
+   "chainRepeat": 1,
+   "parts": [
+    {
+     "sample": 101,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 118,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 6,
+     "ifxEdit": 53,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 1,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 4,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 8,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 12,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 16,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 20,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 24,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 28,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 32,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 36,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 40,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 44,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 48,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 52,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 56,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 60,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 81,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "HPF",
+     "cutoff": 110,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 80,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 188,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 96,
+     "resonance": 20,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 96,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 1,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 5,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 9,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 13,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 17,
+       "v": 100,
+       "g": 96,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 21,
+       "v": 100,
+       "g": 96,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 25,
+       "v": 100,
+       "g": 96,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 29,
+       "v": 100,
+       "g": 96,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 33,
+       "v": 100,
+       "g": 96,
+       "n": [
+        55
+       ]
+      },
+      {
+       "s": 37,
+       "v": 100,
+       "g": 96,
+       "n": [
+        55
+       ]
+      },
+      {
+       "s": 41,
+       "v": 100,
+       "g": 96,
+       "n": [
+        55
+       ]
+      },
+      {
+       "s": 45,
+       "v": 100,
+       "g": 96,
+       "n": [
+        55
+       ]
+      },
+      {
+       "s": 49,
+       "v": 100,
+       "g": 96,
+       "n": [
+        53
+       ]
+      },
+      {
+       "s": 53,
+       "v": 100,
+       "g": 96,
+       "n": [
+        53
+       ]
+      },
+      {
+       "s": 57,
+       "v": 100,
+       "g": 96,
+       "n": [
+        53
+       ]
+      },
+      {
+       "s": 61,
+       "v": 100,
+       "g": 96,
+       "n": [
+        53
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 217,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 100,
+     "resonance": 30,
+     "egInt": 20,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 88,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 3,
+       "v": 100,
+       "g": 48,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 7,
+       "v": 100,
+       "g": 48,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 11,
+       "v": 100,
+       "g": 48,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 14,
+       "v": 100,
+       "g": 48,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 19,
+       "v": 100,
+       "g": 48,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 23,
+       "v": 100,
+       "g": 48,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 27,
+       "v": 100,
+       "g": 48,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 30,
+       "v": 100,
+       "g": 48,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 35,
+       "v": 100,
+       "g": 48,
+       "n": [
+        58
+       ]
+      },
+      {
+       "s": 39,
+       "v": 100,
+       "g": 48,
+       "n": [
+        58
+       ]
+      },
+      {
+       "s": 43,
+       "v": 100,
+       "g": 48,
+       "n": [
+        58
+       ]
+      },
+      {
+       "s": 46,
+       "v": 100,
+       "g": 48,
+       "n": [
+        58
+       ]
+      },
+      {
+       "s": 51,
+       "v": 100,
+       "g": 48,
+       "n": [
+        56
+       ]
+      },
+      {
+       "s": 55,
+       "v": 100,
+       "g": 48,
+       "n": [
+        56
+       ]
+      },
+      {
+       "s": 59,
+       "v": 100,
+       "g": 48,
+       "n": [
+        56
+       ]
+      },
+      {
+       "s": 62,
+       "v": 100,
+       "g": 48,
+       "n": [
+        56
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 289,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 92,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 4,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 12,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 20,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 28,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 36,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 44,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 52,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 60,
+       "v": 110,
+       "g": 60
+      }
+     ]
+    },
+    {
+     "sample": 301,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 85,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 30,
+     "ifxEdit": 40,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 242,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 120,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 78,
+     "pan": -12,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 1,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 2,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 3,
+       "v": 76,
+       "g": 30
+      },
+      {
+       "s": 4,
+       "v": 77,
+       "g": 30
+      },
+      {
+       "s": 5,
+       "v": 61,
+       "g": 30
+      },
+      {
+       "s": 6,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 7,
+       "v": 75,
+       "g": 30
+      },
+      {
+       "s": 8,
+       "v": 79,
+       "g": 30
+      },
+      {
+       "s": 9,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 10,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 11,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 12,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 13,
+       "v": 66,
+       "g": 30
+      },
+      {
+       "s": 14,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 15,
+       "v": 58,
+       "g": 30
+      },
+      {
+       "s": 16,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 17,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 18,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 19,
+       "v": 77,
+       "g": 30
+      },
+      {
+       "s": 20,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 21,
+       "v": 76,
+       "g": 30
+      },
+      {
+       "s": 22,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 23,
+       "v": 69,
+       "g": 30
+      },
+      {
+       "s": 24,
+       "v": 69,
+       "g": 30
+      },
+      {
+       "s": 25,
+       "v": 78,
+       "g": 30
+      },
+      {
+       "s": 26,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 27,
+       "v": 57,
+       "g": 30
+      },
+      {
+       "s": 28,
+       "v": 56,
+       "g": 30
+      },
+      {
+       "s": 29,
+       "v": 66,
+       "g": 30
+      },
+      {
+       "s": 30,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 31,
+       "v": 68,
+       "g": 30
+      },
+      {
+       "s": 32,
+       "v": 67,
+       "g": 30
+      },
+      {
+       "s": 33,
+       "v": 68,
+       "g": 30
+      },
+      {
+       "s": 34,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 35,
+       "v": 80,
+       "g": 30
+      },
+      {
+       "s": 36,
+       "v": 70,
+       "g": 30
+      },
+      {
+       "s": 37,
+       "v": 78,
+       "g": 30
+      },
+      {
+       "s": 38,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 39,
+       "v": 61,
+       "g": 30
+      },
+      {
+       "s": 40,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 41,
+       "v": 61,
+       "g": 30
+      },
+      {
+       "s": 42,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 43,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 44,
+       "v": 67,
+       "g": 30
+      },
+      {
+       "s": 45,
+       "v": 80,
+       "g": 30
+      },
+      {
+       "s": 46,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 47,
+       "v": 77,
+       "g": 30
+      },
+      {
+       "s": 48,
+       "v": 77,
+       "g": 30
+      },
+      {
+       "s": 49,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 50,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 51,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 52,
+       "v": 56,
+       "g": 30
+      },
+      {
+       "s": 53,
+       "v": 61,
+       "g": 30
+      },
+      {
+       "s": 54,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 55,
+       "v": 72,
+       "g": 30
+      },
+      {
+       "s": 56,
+       "v": 66,
+       "g": 30
+      },
+      {
+       "s": 57,
+       "v": 77,
+       "g": 30
+      },
+      {
+       "s": 58,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 59,
+       "v": 61,
+       "g": 30
+      },
+      {
+       "s": 60,
+       "v": 65,
+       "g": 30
+      },
+      {
+       "s": 61,
+       "v": 62,
+       "g": 30
+      },
+      {
+       "s": 62,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 63,
+       "v": 58,
+       "g": 30
+      }
+     ]
+    },
+    {
+     "sample": 268,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 72,
+     "pan": 14,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 2,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 6,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 10,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 14,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 18,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 22,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 26,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 30,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 34,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 38,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 42,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 46,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 50,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 54,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 58,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 62,
+       "v": 90,
+       "g": 50
+      }
+     ]
+    },
+    {
+     "sample": 308,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 60,
+     "pan": 20,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 324,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 70,
+     "pan": -25,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 27,
+     "ifxEdit": 50,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 1,
+       "v": 90,
+       "g": 40,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 14,
+       "v": 81,
+       "g": 40,
+       "n": [
+        72
+       ]
+      },
+      {
+       "s": 15,
+       "v": 73,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 19,
+       "v": 96,
+       "g": 40,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 31,
+       "v": 89,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 35,
+       "v": 87,
+       "g": 40,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 47,
+       "v": 94,
+       "g": 40,
+       "n": [
+        72
+       ]
+      },
+      {
+       "s": 57,
+       "v": 106,
+       "g": 40,
+       "n": [
+        65
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 340,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 375,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 392,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 427,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 457,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 78,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 110,
+       "g": 96
+      }
+     ]
+    },
+    {
+     "sample": 486,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    }
+   ],
+   "motion": []
+  },
+  {
+   "format": "electribesim-pattern",
+   "version": 1,
+   "name": "Betonfabri Break",
+   "style": "Industrial Tekk",
+   "tempo": 160.0,
+   "swing": 0,
+   "length": 4,
+   "beat": "16",
+   "key": 5,
+   "scale": 6,
+   "chordSet": 2,
+   "gateArp": 4,
+   "mfxType": 17,
+   "mfxHold": false,
+   "alt1314": false,
+   "alt1516": false,
+   "grooveType": 0,
+   "grooveDepth": 0,
+   "chainTo": -1,
+   "chainRepeat": 1,
+   "parts": [
+    {
+     "sample": 114,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 118,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 6,
+     "ifxEdit": 30,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 1,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 86,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "HPF",
+     "cutoff": 110,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 80,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 200,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 96,
+     "resonance": 20,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 96,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 209,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 286,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 92,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 296,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 85,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 30,
+     "ifxEdit": 40,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 251,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 120,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 78,
+     "pan": -12,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 268,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 72,
+     "pan": 14,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 310,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 60,
+     "pan": 20,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 317,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 70,
+     "pan": -25,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 27,
+     "ifxEdit": 50,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 7,
+       "v": 87,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 30,
+       "v": 97,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 31,
+       "v": 77,
+       "g": 40,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 42,
+       "v": 108,
+       "g": 40,
+       "n": [
+        72
+       ]
+      },
+      {
+       "s": 54,
+       "v": 72,
+       "g": 40,
+       "n": [
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 339,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 362,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 385,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 423,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 459,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 78,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 110,
+       "g": 96
+      }
+     ]
+    },
+    {
+     "sample": 487,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    }
+   ],
+   "motion": []
+  },
+  {
+   "format": "electribesim-pattern",
+   "version": 1,
+   "name": "Betonfabri Build-up",
+   "style": "Industrial Tekk",
+   "tempo": 160.0,
+   "swing": 0,
+   "length": 4,
+   "beat": "16",
+   "key": 5,
+   "scale": 6,
+   "chordSet": 2,
+   "gateArp": 5,
+   "mfxType": 17,
+   "mfxHold": false,
+   "alt1314": false,
+   "alt1516": false,
+   "grooveType": 0,
+   "grooveDepth": 0,
+   "chainTo": -1,
+   "chainRepeat": 1,
+   "parts": [
+    {
+     "sample": 117,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 118,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 6,
+     "ifxEdit": 43,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 1,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 4,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 8,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 12,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 16,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 20,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 24,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 28,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 32,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 36,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 40,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 44,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 48,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 50,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 52,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 54,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 56,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 58,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 60,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 62,
+       "v": 100,
+       "g": 50,
+       "n": [
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 92,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "HPF",
+     "cutoff": 110,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 80,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 200,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 96,
+     "resonance": 20,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 96,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 1,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 5,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 9,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 13,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 17,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 21,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 25,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 29,
+       "v": 100,
+       "g": 96,
+       "n": [
+        57
+       ]
+      },
+      {
+       "s": 33,
+       "v": 100,
+       "g": 96,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 37,
+       "v": 100,
+       "g": 96,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 41,
+       "v": 100,
+       "g": 96,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 45,
+       "v": 100,
+       "g": 96,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 49,
+       "v": 100,
+       "g": 96,
+       "n": [
+        58
+       ]
+      },
+      {
+       "s": 53,
+       "v": 100,
+       "g": 96,
+       "n": [
+        58
+       ]
+      },
+      {
+       "s": 57,
+       "v": 100,
+       "g": 96,
+       "n": [
+        58
+       ]
+      },
+      {
+       "s": 61,
+       "v": 100,
+       "g": 96,
+       "n": [
+        58
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 202,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 277,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 92,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 299,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 85,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 30,
+     "ifxEdit": 40,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 60,
+       "g": 40,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 4,
+       "v": 63,
+       "g": 40,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 8,
+       "v": 67,
+       "g": 40,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 12,
+       "v": 71,
+       "g": 40,
+       "n": [
+        62
+       ]
+      },
+      {
+       "s": 16,
+       "v": 75,
+       "g": 40,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 20,
+       "v": 78,
+       "g": 40,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 24,
+       "v": 82,
+       "g": 40,
+       "n": [
+        64
+       ]
+      },
+      {
+       "s": 28,
+       "v": 86,
+       "g": 40,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 32,
+       "v": 90,
+       "g": 40,
+       "n": [
+        66
+       ]
+      },
+      {
+       "s": 34,
+       "v": 91,
+       "g": 40,
+       "n": [
+        66
+       ]
+      },
+      {
+       "s": 36,
+       "v": 93,
+       "g": 40,
+       "n": [
+        66
+       ]
+      },
+      {
+       "s": 38,
+       "v": 95,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 40,
+       "v": 97,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 42,
+       "v": 99,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 44,
+       "v": 101,
+       "g": 40,
+       "n": [
+        68
+       ]
+      },
+      {
+       "s": 46,
+       "v": 103,
+       "g": 40,
+       "n": [
+        68
+       ]
+      },
+      {
+       "s": 48,
+       "v": 105,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 49,
+       "v": 105,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 50,
+       "v": 106,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 51,
+       "v": 107,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 52,
+       "v": 108,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 53,
+       "v": 109,
+       "g": 40,
+       "n": [
+        69
+       ]
+      },
+      {
+       "s": 54,
+       "v": 110,
+       "g": 40,
+       "n": [
+        70
+       ]
+      },
+      {
+       "s": 55,
+       "v": 111,
+       "g": 40,
+       "n": [
+        70
+       ]
+      },
+      {
+       "s": 56,
+       "v": 112,
+       "g": 40,
+       "n": [
+        70
+       ]
+      },
+      {
+       "s": 57,
+       "v": 113,
+       "g": 40,
+       "n": [
+        70
+       ]
+      },
+      {
+       "s": 58,
+       "v": 114,
+       "g": 40,
+       "n": [
+        70
+       ]
+      },
+      {
+       "s": 59,
+       "v": 115,
+       "g": 40,
+       "n": [
+        71
+       ]
+      },
+      {
+       "s": 60,
+       "v": 116,
+       "g": 40,
+       "n": [
+        71
+       ]
+      },
+      {
+       "s": 61,
+       "v": 117,
+       "g": 40,
+       "n": [
+        71
+       ]
+      },
+      {
+       "s": 62,
+       "v": 118,
+       "g": 40,
+       "n": [
+        71
+       ]
+      },
+      {
+       "s": 63,
+       "v": 119,
+       "g": 40,
+       "n": [
+        71
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 247,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 120,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 78,
+     "pan": -12,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 1,
+       "v": 70,
+       "g": 30
+      },
+      {
+       "s": 2,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 3,
+       "v": 74,
+       "g": 30
+      },
+      {
+       "s": 4,
+       "v": 79,
+       "g": 30
+      },
+      {
+       "s": 5,
+       "v": 68,
+       "g": 30
+      },
+      {
+       "s": 6,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 7,
+       "v": 72,
+       "g": 30
+      },
+      {
+       "s": 8,
+       "v": 77,
+       "g": 30
+      },
+      {
+       "s": 9,
+       "v": 75,
+       "g": 30
+      },
+      {
+       "s": 10,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 11,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 12,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 13,
+       "v": 78,
+       "g": 30
+      },
+      {
+       "s": 14,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 15,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 16,
+       "v": 72,
+       "g": 30
+      },
+      {
+       "s": 17,
+       "v": 75,
+       "g": 30
+      },
+      {
+       "s": 18,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 19,
+       "v": 58,
+       "g": 30
+      },
+      {
+       "s": 20,
+       "v": 61,
+       "g": 30
+      },
+      {
+       "s": 21,
+       "v": 57,
+       "g": 30
+      },
+      {
+       "s": 22,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 23,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 24,
+       "v": 72,
+       "g": 30
+      },
+      {
+       "s": 25,
+       "v": 63,
+       "g": 30
+      },
+      {
+       "s": 26,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 27,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 28,
+       "v": 60,
+       "g": 30
+      },
+      {
+       "s": 29,
+       "v": 70,
+       "g": 30
+      },
+      {
+       "s": 30,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 31,
+       "v": 74,
+       "g": 30
+      },
+      {
+       "s": 32,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 33,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 34,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 35,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 36,
+       "v": 80,
+       "g": 30
+      },
+      {
+       "s": 37,
+       "v": 74,
+       "g": 30
+      },
+      {
+       "s": 38,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 39,
+       "v": 76,
+       "g": 30
+      },
+      {
+       "s": 40,
+       "v": 58,
+       "g": 30
+      },
+      {
+       "s": 41,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 42,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 43,
+       "v": 78,
+       "g": 30
+      },
+      {
+       "s": 44,
+       "v": 70,
+       "g": 30
+      },
+      {
+       "s": 45,
+       "v": 65,
+       "g": 30
+      },
+      {
+       "s": 46,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 47,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 48,
+       "v": 72,
+       "g": 30
+      },
+      {
+       "s": 49,
+       "v": 62,
+       "g": 30
+      },
+      {
+       "s": 50,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 51,
+       "v": 65,
+       "g": 30
+      },
+      {
+       "s": 52,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 53,
+       "v": 62,
+       "g": 30
+      },
+      {
+       "s": 54,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 55,
+       "v": 63,
+       "g": 30
+      },
+      {
+       "s": 56,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 57,
+       "v": 74,
+       "g": 30
+      },
+      {
+       "s": 58,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 59,
+       "v": 58,
+       "g": 30
+      },
+      {
+       "s": 60,
+       "v": 61,
+       "g": 30
+      },
+      {
+       "s": 61,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 62,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 63,
+       "v": 72,
+       "g": 30
+      }
+     ]
+    },
+    {
+     "sample": 265,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 72,
+     "pan": 14,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 315,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 60,
+     "pan": 20,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 318,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 70,
+     "pan": -25,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 27,
+     "ifxEdit": 50,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 347,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 358,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 393,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 424,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 435,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 80,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 100,
+       "g": "TIE"
+      }
+     ]
+    },
+    {
+     "sample": 481,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    }
+   ],
+   "motion": [
+    {
+     "part": 2,
+     "param": "cutoff",
+     "smooth": true,
+     "values": [
+      40,
+      41,
+      42,
+      44,
+      45,
+      46,
+      48,
+      49,
+      51,
+      52,
+      53,
+      55,
+      56,
+      57,
+      59,
+      60,
+      62,
+      63,
+      64,
+      66,
+      67,
+      69,
+      70,
+      71,
+      73,
+      74,
+      75,
+      77,
+      78,
+      80,
+      81,
+      82,
+      84,
+      85,
+      86,
+      88,
+      89,
+      91,
+      92,
+      93,
+      95,
+      96,
+      98,
+      99,
+      100,
+      102,
+      103,
+      104,
+      106,
+      107,
+      109,
+      110,
+      111,
+      113,
+      114,
+      115,
+      117,
+      118,
+      120,
+      121,
+      122,
+      124,
+      125,
+      127
+     ]
+    },
+    {
+     "part": 6,
+     "param": "level",
+     "smooth": true,
+     "values": [
+      40,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "format": "electribesim-pattern",
+   "version": 1,
+   "name": "Betonfabri Drop 2",
+   "style": "Industrial Tekk",
+   "tempo": 160.0,
+   "swing": 0,
+   "length": 4,
+   "beat": "16",
+   "key": 5,
+   "scale": 6,
+   "chordSet": 2,
+   "gateArp": 6,
+   "mfxType": 17,
+   "mfxHold": false,
+   "alt1314": false,
+   "alt1516": false,
+   "grooveType": 0,
+   "grooveDepth": 0,
+   "chainTo": -1,
+   "chainRepeat": 1,
+   "parts": [
+    {
+     "sample": 102,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 118,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 6,
+     "ifxEdit": 42,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 1,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 4,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 8,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 12,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 16,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 20,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 24,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 28,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 32,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 36,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 40,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 44,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 48,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 52,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 56,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 60,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 90,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "HPF",
+     "cutoff": 110,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 80,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 10,
+       "v": 90,
+       "g": 30,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 26,
+       "v": 90,
+       "g": 30,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 42,
+       "v": 90,
+       "g": 30,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 58,
+       "v": 90,
+       "g": 30,
+       "n": [
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 182,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 96,
+     "resonance": 20,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 96,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 1,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 5,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 9,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 13,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 17,
+       "v": 100,
+       "g": 96,
+       "n": [
+        59
+       ]
+      },
+      {
+       "s": 21,
+       "v": 100,
+       "g": 96,
+       "n": [
+        59
+       ]
+      },
+      {
+       "s": 25,
+       "v": 100,
+       "g": 96,
+       "n": [
+        59
+       ]
+      },
+      {
+       "s": 29,
+       "v": 100,
+       "g": 96,
+       "n": [
+        59
+       ]
+      },
+      {
+       "s": 33,
+       "v": 100,
+       "g": 96,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 37,
+       "v": 100,
+       "g": 96,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 41,
+       "v": 100,
+       "g": 96,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 45,
+       "v": 100,
+       "g": 96,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 49,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 53,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 57,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 61,
+       "v": 100,
+       "g": 96,
+       "n": [
+        63
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 204,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 100,
+     "resonance": 30,
+     "egInt": 20,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 88,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 3,
+       "v": 100,
+       "g": 48,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 7,
+       "v": 100,
+       "g": 48,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 11,
+       "v": 100,
+       "g": 48,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 14,
+       "v": 100,
+       "g": 48,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 19,
+       "v": 100,
+       "g": 48,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 23,
+       "v": 100,
+       "g": 48,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 27,
+       "v": 100,
+       "g": 48,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 30,
+       "v": 100,
+       "g": 48,
+       "n": [
+        61
+       ]
+      },
+      {
+       "s": 35,
+       "v": 100,
+       "g": 48,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 39,
+       "v": 100,
+       "g": 48,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 43,
+       "v": 100,
+       "g": 48,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 46,
+       "v": 100,
+       "g": 48,
+       "n": [
+        63
+       ]
+      },
+      {
+       "s": 51,
+       "v": 100,
+       "g": 48,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 55,
+       "v": 100,
+       "g": 48,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 59,
+       "v": 100,
+       "g": 48,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 62,
+       "v": 100,
+       "g": 48,
+       "n": [
+        65
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 283,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 92,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 4,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 12,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 20,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 28,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 36,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 44,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 52,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 60,
+       "v": 110,
+       "g": 60
+      }
+     ]
+    },
+    {
+     "sample": 302,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 85,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 30,
+     "ifxEdit": 40,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 255,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 120,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 78,
+     "pan": -12,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 1,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 2,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 3,
+       "v": 79,
+       "g": 30
+      },
+      {
+       "s": 4,
+       "v": 60,
+       "g": 30
+      },
+      {
+       "s": 5,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 6,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 7,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 8,
+       "v": 62,
+       "g": 30
+      },
+      {
+       "s": 9,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 10,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 11,
+       "v": 58,
+       "g": 30
+      },
+      {
+       "s": 12,
+       "v": 70,
+       "g": 30
+      },
+      {
+       "s": 13,
+       "v": 80,
+       "g": 30
+      },
+      {
+       "s": 14,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 15,
+       "v": 67,
+       "g": 30
+      },
+      {
+       "s": 16,
+       "v": 57,
+       "g": 30
+      },
+      {
+       "s": 17,
+       "v": 58,
+       "g": 30
+      },
+      {
+       "s": 18,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 19,
+       "v": 71,
+       "g": 30
+      },
+      {
+       "s": 20,
+       "v": 75,
+       "g": 30
+      },
+      {
+       "s": 21,
+       "v": 70,
+       "g": 30
+      },
+      {
+       "s": 22,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 23,
+       "v": 78,
+       "g": 30
+      },
+      {
+       "s": 24,
+       "v": 56,
+       "g": 30
+      },
+      {
+       "s": 25,
+       "v": 60,
+       "g": 30
+      },
+      {
+       "s": 26,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 27,
+       "v": 65,
+       "g": 30
+      },
+      {
+       "s": 28,
+       "v": 58,
+       "g": 30
+      },
+      {
+       "s": 29,
+       "v": 78,
+       "g": 30
+      },
+      {
+       "s": 30,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 31,
+       "v": 56,
+       "g": 30
+      },
+      {
+       "s": 32,
+       "v": 60,
+       "g": 30
+      },
+      {
+       "s": 33,
+       "v": 55,
+       "g": 30
+      },
+      {
+       "s": 34,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 35,
+       "v": 74,
+       "g": 30
+      },
+      {
+       "s": 36,
+       "v": 68,
+       "g": 30
+      },
+      {
+       "s": 37,
+       "v": 75,
+       "g": 30
+      },
+      {
+       "s": 38,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 39,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 40,
+       "v": 73,
+       "g": 30
+      },
+      {
+       "s": 41,
+       "v": 72,
+       "g": 30
+      },
+      {
+       "s": 42,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 43,
+       "v": 68,
+       "g": 30
+      },
+      {
+       "s": 44,
+       "v": 66,
+       "g": 30
+      },
+      {
+       "s": 45,
+       "v": 74,
+       "g": 30
+      },
+      {
+       "s": 46,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 47,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 48,
+       "v": 57,
+       "g": 30
+      },
+      {
+       "s": 49,
+       "v": 70,
+       "g": 30
+      },
+      {
+       "s": 50,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 51,
+       "v": 61,
+       "g": 30
+      },
+      {
+       "s": 52,
+       "v": 66,
+       "g": 30
+      },
+      {
+       "s": 53,
+       "v": 58,
+       "g": 30
+      },
+      {
+       "s": 54,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 55,
+       "v": 56,
+       "g": 30
+      },
+      {
+       "s": 56,
+       "v": 57,
+       "g": 30
+      },
+      {
+       "s": 57,
+       "v": 79,
+       "g": 30
+      },
+      {
+       "s": 58,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 59,
+       "v": 59,
+       "g": 30
+      },
+      {
+       "s": 60,
+       "v": 68,
+       "g": 30
+      },
+      {
+       "s": 61,
+       "v": 68,
+       "g": 30
+      },
+      {
+       "s": 62,
+       "v": 100,
+       "g": 30
+      },
+      {
+       "s": 63,
+       "v": 79,
+       "g": 30
+      }
+     ]
+    },
+    {
+     "sample": 269,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 72,
+     "pan": 14,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 2,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 6,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 10,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 14,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 18,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 22,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 26,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 30,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 34,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 38,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 42,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 46,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 50,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 54,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 58,
+       "v": 90,
+       "g": 50
+      },
+      {
+       "s": 62,
+       "v": 90,
+       "g": 50
+      }
+     ]
+    },
+    {
+     "sample": 315,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 60,
+     "pan": 20,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 316,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 70,
+     "pan": -25,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 27,
+     "ifxEdit": 50,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 6,
+       "v": 85,
+       "g": 40,
+       "n": [
+        72
+       ]
+      },
+      {
+       "s": 13,
+       "v": 104,
+       "g": 40,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 22,
+       "v": 75,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 25,
+       "v": 89,
+       "g": 40,
+       "n": [
+        72
+       ]
+      },
+      {
+       "s": 27,
+       "v": 84,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 30,
+       "v": 109,
+       "g": 40,
+       "n": [
+        65
+       ]
+      },
+      {
+       "s": 45,
+       "v": 107,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 50,
+       "v": 81,
+       "g": 40,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 51,
+       "v": 85,
+       "g": 40,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 55,
+       "v": 102,
+       "g": 40,
+       "n": [
+        72
+       ]
+      },
+      {
+       "s": 59,
+       "v": 100,
+       "g": 40,
+       "n": [
+        67
+       ]
+      },
+      {
+       "s": 62,
+       "v": 110,
+       "g": 40,
+       "n": [
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 355,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 372,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 386,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 425,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 451,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 78,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 110,
+       "g": 96
+      }
+     ]
+    },
+    {
+     "sample": 485,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    }
+   ],
+   "motion": []
+  },
+  {
+   "format": "electribesim-pattern",
+   "version": 1,
+   "name": "Betonfabri Outro",
+   "style": "Industrial Tekk",
+   "tempo": 160.0,
+   "swing": 0,
+   "length": 4,
+   "beat": "16",
+   "key": 5,
+   "scale": 6,
+   "chordSet": 2,
+   "gateArp": 7,
+   "mfxType": 17,
+   "mfxHold": false,
+   "alt1314": false,
+   "alt1516": false,
+   "grooveType": 0,
+   "grooveDepth": 0,
+   "chainTo": -1,
+   "chainRepeat": 1,
+   "parts": [
+    {
+     "sample": 101,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 118,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 6,
+     "ifxEdit": 52,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 1,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 4,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 8,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 12,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 16,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 20,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 24,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 28,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 32,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 36,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 40,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 44,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 48,
+       "v": 120,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 52,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 56,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      },
+      {
+       "s": 60,
+       "v": 112,
+       "g": 60,
+       "n": [
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "sample": 83,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "HPF",
+     "cutoff": 110,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 80,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 194,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 96,
+     "resonance": 20,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 96,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 0,
+     "voiceAssign": "Mono1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 211,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 289,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 92,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 4,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 12,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 20,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 28,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 36,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 44,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 52,
+       "v": 110,
+       "g": 60
+      },
+      {
+       "s": 60,
+       "v": 110,
+       "g": 60
+      }
+     ]
+    },
+    {
+     "sample": 293,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 85,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 30,
+     "ifxEdit": 40,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 245,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 120,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 78,
+     "pan": -12,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 263,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 72,
+     "pan": 14,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 2,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 6,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 10,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 14,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 18,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 22,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 26,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 30,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 34,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 38,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 42,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 46,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 50,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 54,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 58,
+       "v": 100,
+       "g": 60
+      },
+      {
+       "s": 62,
+       "v": 100,
+       "g": 60
+      }
+     ]
+    },
+    {
+     "sample": 310,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 60,
+     "pan": 20,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 317,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 70,
+     "pan": -25,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 1,
+     "ifxType": 27,
+     "ifxEdit": 50,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 345,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 365,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 391,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 426,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    },
+    {
+     "sample": 468,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 70,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": [
+      {
+       "s": 0,
+       "v": 100,
+       "g": 96
+      }
+     ]
+    },
+    {
+     "sample": 484,
+     "pitch": 0,
+     "glide": 0,
+     "start": 0,
+     "reverse": 0,
+     "filterType": "LPF",
+     "cutoff": 127,
+     "resonance": 0,
+     "egInt": 0,
+     "modType": 1,
+     "modDepth": 0,
+     "modSpeed": 64,
+     "bpmSync": 1,
+     "level": 100,
+     "pan": 0,
+     "attack": 0,
+     "decay": 127,
+     "ampEg": 0,
+     "ifxOn": 0,
+     "ifxType": 1,
+     "ifxEdit": 64,
+     "mfxSend": 1,
+     "voiceAssign": "Poly1",
+     "motionSeq": "Smooth",
+     "priority": 0,
+     "padVelocity": 0,
+     "scaleMode": 1,
+     "mute": false,
+     "steps": []
+    }
+   ],
+   "motion": [
+    {
+     "part": 0,
+     "param": "cutoff",
+     "smooth": true,
+     "values": [
+      127,
+      125,
+      124,
+      123,
+      121,
+      120,
+      119,
+      118,
+      116,
+      115,
+      114,
+      113,
+      111,
+      110,
+      109,
+      107,
+      106,
+      105,
+      104,
+      102,
+      101,
+      100,
+      99,
+      97,
+      96,
+      95,
+      93,
+      92,
+      91,
+      90,
+      88,
+      87,
+      86,
+      85,
+      83,
+      82,
+      81,
+      80,
+      78,
+      77,
+      76,
+      74,
+      73,
+      72,
+      71,
+      69,
+      68,
+      67,
+      66,
+      64,
+      63,
+      62,
+      60,
+      59,
+      58,
+      57,
+      55,
+      54,
+      53,
+      52,
+      50,
+      49,
+      48,
+      47
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "pattern": 0,
+   "repeats": 2,
+   "mute": []
+  },
+  {
+   "name": "Build-up",
+   "pattern": 1,
+   "repeats": 1,
+   "mute": []
+  },
+  {
+   "name": "Drop 1",
+   "pattern": 2,
+   "repeats": 4,
+   "mute": []
+  },
+  {
+   "name": "Break",
+   "pattern": 3,
+   "repeats": 2,
+   "mute": []
+  },
+  {
+   "name": "Build-up 2",
+   "pattern": 4,
+   "repeats": 1,
+   "mute": []
+  },
+  {
+   "name": "Drop 2",
+   "pattern": 5,
+   "repeats": 4,
+   "mute": []
+  },
+  {
+   "name": "Outro",
+   "pattern": 6,
+   "repeats": 2,
+   "mute": []
+  }
+ ]
+}
