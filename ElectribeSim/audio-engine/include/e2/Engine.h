@@ -41,6 +41,7 @@ enum CmdType : uint8_t {
     C_SET_TOUCH_MODE,     // a = 0 off, 1 touch scale, 2 gate arp
     C_SET_CHAIN_ENABLED,  // b = on
     C_RESET_MOTION_OVERRIDES,
+    C_JUMP_STEP,          // a = step (Step Jump mode)
 };
 
 enum PatternField : uint8_t {
@@ -104,6 +105,7 @@ public:
     // convenience helpers (control thread)
     void play() { send(Command{C_PLAY}); }
     void stop() { send(Command{C_STOP}); }
+    void jumpToStep(int step) { Command c{C_JUMP_STEP}; c.a = (int16_t)step; send(c); }
     void setTempo(float bpm) { Command c{C_SET_TEMPO}; c.f1 = bpm; send(c); }
     void noteOn(int part, int note, int vel) { Command c{C_NOTE_ON}; c.a = (int16_t)part; c.b = (int16_t)note; c.c = (int16_t)vel; send(c); }
     void noteOff(int part, int note) { Command c{C_NOTE_OFF}; c.a = (int16_t)part; c.b = (int16_t)note; send(c); }

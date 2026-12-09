@@ -89,6 +89,21 @@ TEST(sequencer_step_timing_is_sample_accurate) {
     for (size_t i = 0; i < 16 && i < on.size(); ++i) CHECK_NEAR(static_cast<double>(on[i]), i * step, 1.01);
 }
 
+TEST(step_jump_restarts_at_given_step) {
+    auto e = makeEngine();
+    Pattern& p = e->patternUnsafe(0);
+    p.p.tempo = 120.0f;
+    p.parts[0].params.v[P_SAMPLE] = 1;
+    p.parts[0].steps[9].on = true;   // only step 10 has a note
+    e->play();
+    run(*e, 0.05);
+    e->jumpToStep(9);
+    auto out = run(*e, 0.3);
+    auto on = onsets(out);
+    CHECK(!on.empty());
+    if (!on.empty()) CHECK(on[0] < 300);  // fires right after the jump, not 9 steps later
+}
+
 TEST(tempo_175_bpm_bar_length) {
     auto e = makeEngine();
     Pattern& p = e->patternUnsafe(0);

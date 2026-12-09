@@ -416,6 +416,13 @@ void Engine::handle(const Command& c) {
                     for (int q = 0; q < P_COUNT; ++q)
                         if (c.b < 0 || q == c.b) motionValue_[p][q] = kNoMotion;
             break;
+        case C_JUMP_STEP:
+            if (playing_ && c.a >= 0 && c.a < current().p.length * kStepsPerBar) {
+                step_ = c.a;
+                posInStep_ = 0.0;
+                stepFired_ = false;
+            }
+            break;
         case C_RESET_MOTION_OVERRIDES:
             for (auto& row : motionOverride_) for (auto& v : row) v = false;
             break;
