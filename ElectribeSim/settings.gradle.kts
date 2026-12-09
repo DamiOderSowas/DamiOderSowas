@@ -10,7 +10,7 @@ dependencyResolutionManagement {
 }
 
 // Pure Kotlin/JVM modules: build and test anywhere (no Android SDK needed).
-include(":hardware-simulator", ":firmware-simulator")
+include(":hardware-simulator", ":firmware-simulator", ":engine-jni")
 
 // The Android app is only included when an Android SDK is available.
 val localProps = file("local.properties")
