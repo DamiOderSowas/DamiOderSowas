@@ -13,9 +13,15 @@ defaults:
   run:
     working-directory: ElectribeSim
 
+concurrency:
+  group: electribesim-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -50,6 +56,18 @@ jobs:
           name: ElectribeSim-debug-apk
           path: ElectribeSim/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+
+      # Direct download link (works in a phone browser, unlike workflow artifacts):
+      # https://github.com/<owner>/<repo>/releases/download/electribesim-latest/ElectribeSim-debug.apk
+      - name: Publish APK as pre-release "electribesim-latest"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk ElectribeSim-debug.apk
+          gh release delete electribesim-latest --yes --cleanup-tag || true
+          gh release create electribesim-latest ElectribeSim-debug.apk --prerelease --target "$GITHUB_SHA" \
+            --title "ElectribeSim – Debug-Build (inoffizieller Simulator)" \
+            --notes "Automatischer Debug-Build von ${GITHUB_SHA::7}. Inoffizieller Simulator, nicht von KORG. Noch nicht auf einem Gerät getestet. Installation: APK herunterladen und öffnen (Installation aus unbekannten Quellen erlauben)."
 
       - uses: actions/upload-artifact@v4
         if: always()
