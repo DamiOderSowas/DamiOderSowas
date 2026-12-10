@@ -21,6 +21,7 @@ class MainActivity : ComponentActivity() {
     private lateinit var platform: AndroidPlatform
     private lateinit var engine: NativeEngine
     private var ctrl by mutableStateOf<AppController?>(null)
+    private var crashReport by mutableStateOf<String?>(null)
     private var pendingPick: ((File?) -> Unit)? = null
 
     private val pickLauncher = registerForActivityResult(ActivityResultContracts.GetContent()) { uri ->
@@ -48,7 +49,12 @@ class MainActivity : ComponentActivity() {
             systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
         }
 
+        // report of the previous run's crash (if any) before new handlers can overwrite it
+        crashReport = CrashLog.takePending(this)
+        CrashLog.installJavaHandler(this)
+
         NativeEngine.load()
+        NativeEngine.installCrashHandler(CrashLog.nativeFile(this).absolutePath)
         engine = NativeEngine(48000)
         platform = AndroidPlatform(this)
         val c = AppController(platform, engine)
@@ -57,7 +63,11 @@ class MainActivity : ComponentActivity() {
             c.startEngine()
             runOnUiThread { ctrl = c; if (!c.audioRunning) c.showToast("Audio: " + engine.lastError) }
         }
-        setContent { ctrl?.let { AppRoot(it) } ?: LoadingScreen() }
+        setContent {
+            val report = crashReport
+            if (report != null) CrashScreen(report) { crashReport = null }
+            else ctrl?.let { AppRoot(it) } ?: LoadingScreen()
+        }
     }
 
     override fun onStart() { super.onStart(); ctrl?.resumeAudio() }

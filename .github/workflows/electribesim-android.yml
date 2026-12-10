@@ -48,6 +48,14 @@ jobs:
       - name: JVM tests (firmware, JNI, UI)
         run: ./gradlew --no-daemon test :hardware-simulator:test :firmware-simulator:test :engine-jni:test :ui:test
 
+      # NewApi: catches calls to APIs above minSdk 28 (Galaxy S8 = Android 9) that would crash at runtime
+      - name: Lint (API level)
+        run: |
+          if ! ./gradlew --no-daemon :app:lintDebug; then
+            grep -E "Error|error:" app/build/reports/lint-newapi.txt | head -30 | while read -r l; do echo "::error::$l"; done
+            exit 1
+          fi
+
       - name: Build APK
         run: ./gradlew --no-daemon :app:assembleDebug
 
@@ -67,7 +75,7 @@ jobs:
           gh release delete electribesim-latest --yes --cleanup-tag || true
           gh release create electribesim-latest ElectribeSim-debug.apk --prerelease --target "$GITHUB_SHA" \
             --title "ElectribeSim – Debug-Build (inoffizieller Simulator)" \
-            --notes "Automatischer Debug-Build von ${GITHUB_SHA::7}. Inoffizieller Simulator, nicht von KORG. Noch nicht auf einem Gerät getestet. Installation: APK herunterladen und öffnen (Installation aus unbekannten Quellen erlauben)."
+            --notes "Automatischer Debug-Build von ${GITHUB_SHA::7}. Inoffizieller Simulator, nicht von KORG. Absturzberichte werden beim nächsten Start angezeigt (Kopieren/Teilen). Installation: APK herunterladen und öffnen (Installation aus unbekannten Quellen erlauben)."
 
       - uses: actions/upload-artifact@v4
         if: always()
@@ -76,4 +84,5 @@ jobs:
           path: |
             ElectribeSim/*/build/reports/tests/
             ElectribeSim/ui/build/screenshots/
+            ElectribeSim/app/build/reports/lint*
           if-no-files-found: ignore

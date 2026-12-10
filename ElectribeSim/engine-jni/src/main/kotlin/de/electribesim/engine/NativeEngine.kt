@@ -123,6 +123,10 @@ class NativeEngine(sampleRate: Int = 44100) : EngineBridge, AutoCloseable {
         /** Android: System.loadLibrary("e2jni"); host tests: System.load(path). */
         fun load(path: String? = null) { if (path != null) System.load(path) else System.loadLibrary("e2jni") }
 
+        /** Writes signal + backtrace of a native crash to [reportPath] (shown on the next app start). */
+        fun installCrashHandler(reportPath: String) = nInstallCrashHandler(reportPath)
+        @JvmStatic private external fun nInstallCrashHandler(path: String)
+
         @JvmStatic private external fun nCreate(sampleRate: Int): Long
         @JvmStatic private external fun nDestroy(h: Long)
         @JvmStatic private external fun nStart(h: Long, lowLatency: Boolean, bursts: Int): Boolean

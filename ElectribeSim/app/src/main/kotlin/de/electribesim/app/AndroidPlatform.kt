@@ -30,10 +30,20 @@ class AndroidPlatform(private val activity: MainActivity) : Platform {
 
     override fun loadSoundbank(engine: NativeEngine): Int = engine.loadSoundbankAssets(ctx.assets, "soundbank")
 
+    private val canVibrate = vibrator?.hasVibrator() == true
+
     override fun haptic(strong: Boolean) {
         val v = vibrator ?: return
-        if (!v.hasVibrator()) return
-        v.vibrate(VibrationEffect.createPredefined(if (strong) VibrationEffect.EFFECT_CLICK else VibrationEffect.EFFECT_TICK))
+        if (!canVibrate) return
+        // createPredefined/EFFECT_* exist only from API 29; the Galaxy S8 runs Android 9 (API 28).
+        // Haptics are cosmetic: a vendor quirk must never end the app.
+        runCatching {
+            val effect = if (Build.VERSION.SDK_INT >= 29)
+                VibrationEffect.createPredefined(if (strong) VibrationEffect.EFFECT_CLICK else VibrationEffect.EFFECT_TICK)
+            else
+                VibrationEffect.createOneShot(if (strong) 18L else 8L, VibrationEffect.DEFAULT_AMPLITUDE)
+            v.vibrate(effect)
+        }
     }
 
     /** Copies an export into the shared Music/ElectribeSim folder (MediaStore on Android 10+). */

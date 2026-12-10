@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.1 – 2026-12-10
+
+### Fixed
+- App closed on every touch on Android 9 (Galaxy S8): haptic feedback called
+  `VibrationEffect.createPredefined`, which exists only from Android 10 (API 29). Android 9 now uses
+  `createOneShot`; haptics can no longer end the app. Diagnosed from the code (no device log was
+  available); fixed on a device only once the user confirms.
+
+### Added
+- Crash reports: uncaught Kotlin exceptions, native signals (backtrace via a signal handler) and, on
+  Android 11+, the system exit record (ANR, low-memory kill) are shown on the next start with
+  Copy/Share buttons, including the build commit.
+- CI runs Android Lint (`NewApi`) so calls above minSdk 28 fail the build.
+
 ## 0.1.0 – 2026-12-09 (first development version, not released)
 
 ### Added
