@@ -42,7 +42,7 @@ Generation is deterministic (seed 2026), so a rebuild gives identical files (sam
 
 ## 4. Android APK
 
-**Not built in the development environment** (dl.google.com was blocked). Steps for a machine that has the SDK:
+**CI:** every push that touches `ElectribeSim/` builds the debug APK on GitHub Actions (`.github/workflows/electribesim-android.yml`) and attaches it as the artifact `ElectribeSim-debug-apk`. Locally, on a machine with the SDK:
 
 1. Create `local.properties` with `sdk.dir=/path/to/Android/sdk`. `settings.gradle.kts` then includes `:app`.
 2. Install the NDK `27.2.12479018` and CMake `3.22.1` with the SDK manager.

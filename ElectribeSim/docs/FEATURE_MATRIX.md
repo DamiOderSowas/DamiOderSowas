@@ -68,7 +68,7 @@ Origin values:
 
 ## Not done / limits (honest list)
 
-* **No APK was built and nothing ran on an Android device.** The environment blocks dl.google.com (Android SDK, NDK and Google Maven). The `app` module, the Oboe output, `AndroidPlatform` (MediaStore, MIDI, haptics, file picker) and the Android build of the shared UI are therefore **untested**. See BUILD.md for building it locally.
+* **The APK compiles** (GitHub Actions, all tests green there too), but **nothing has run on an Android device yet**. The Oboe output, `AndroidPlatform` (MediaStore, MIDI, haptics, file picker) and the UI on Android are therefore **untested at runtime**.
 * Performance on a Galaxy S8 is **not measured**; PERFORMANCE_REPORT.md contains host measurements and an estimate only.
 * Audio input / resampling, MIDI output and clock sync are not implemented.
 * The official names of the effect and modulation types are not used (they could not be verified).

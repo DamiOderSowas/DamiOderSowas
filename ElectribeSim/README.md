@@ -17,7 +17,7 @@ C++ audio engine (NDK, CMake, Oboe, JNI), fully offline.
 | JNI bridge | ✅ tested on the host JVM against the real engine |
 | Compose UI (device panel + 10 extended screens) | ✅ compiled and tested with Compose Desktop (screenshots, pointer input) |
 | Content: 500 CC0 WAVs, 60 demo patterns, 12 songs, 54 kick + 56 synth presets, 30 lessons DE/EN | ✅ validated |
-| **Android APK** | ⚠️ module written, **not compiled** – the build environment had no Android SDK (dl.google.com blocked). Not run on any device. |
+| **Android APK** | ✅ builds on GitHub Actions (`.github/workflows/electribesim-android.yml`, artifact `ElectribeSim-debug-apk`); ⚠️ **not yet run on a device** |
 
 Details: [Feature matrix](docs/FEATURE_MATRIX.md) · [Test report](docs/TEST_REPORT.md) · [Performance](docs/PERFORMANCE_REPORT.md)
 

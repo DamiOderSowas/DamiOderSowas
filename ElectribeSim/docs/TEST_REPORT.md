@@ -13,7 +13,7 @@ Date: 2026-12-09. Environment: Linux x86-64 container (Intel Xeon 2.1 GHz, 4 cor
 | JVM `engine-jni` | 5 | ✅ | Kotlin → JNI → real C++ engine (host build) |
 | JVM `ui` (Compose Desktop) | 4 | ✅ | rendering, pointer input, extended screens with the real engine |
 | Python `validate_samples.py` | 500 files | ✅ "OK: 500 samples validated" | soundbank |
-| **Android (`:app`)** | – | **not run** | no SDK; no device |
+| **Android (`:app`)** | build | ✅ `assembleDebug` on GitHub Actions (run 48490050590, Ubuntu runner, SDK 35, NDK 27.2) | compiles incl. shared UI, JNI + Oboe; **not run on a device** |
 
 Run commands: `./gradlew test`, `build-host/e2tests`, `python3 tools/validate_samples.py --dir app/src/main/assets/soundbank`.
 
