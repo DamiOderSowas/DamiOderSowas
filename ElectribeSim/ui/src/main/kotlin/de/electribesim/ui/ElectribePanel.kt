@@ -121,7 +121,7 @@ fun ElectribePanel(ctrl: AppController, view: PanelViewState, modifier: Modifier
         @Suppress("UNUSED_VARIABLE") val tick = ctrl.frame   // redraw every frame
         val g = view.geometry(size.width, size.height)
         val hl = ctrl.runner?.highlights()?.toSet() ?: emptySet()
-        renderer.draw(this, g, fw, nowMillis(), hl, view.touchPoint, view.valueRotation)
+        try { renderer.draw(this, g, fw, nowMillis(), hl, view.touchPoint, view.valueRotation) } catch (t: Throwable) { onUiError("draw", t); throw t }
     }
 }
 

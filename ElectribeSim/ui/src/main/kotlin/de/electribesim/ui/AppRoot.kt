@@ -20,6 +20,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import de.electribesim.firmware.LessonRunner
 
+/** Hook for platforms to log UI exceptions before they propagate (web: browser console). */
+var onUiError: (where: String, t: Throwable) -> Unit = { _, _ -> }
+
 /**
  * Root of the app. Original mode: only the device (full screen). Extended mode:
  * device on the left, extension screens on the right.
@@ -28,7 +31,10 @@ import de.electribesim.firmware.LessonRunner
 fun AppRoot(ctrl: AppController, animate: Boolean = true) {
     val view = remember { PanelViewState() }
     if (animate) LaunchedEffect(ctrl) {
-        while (true) { withFrameNanos { }; ctrl.onFrame() }
+        while (true) {
+            withFrameNanos { }
+            try { ctrl.onFrame() } catch (t: Throwable) { onUiError("onFrame", t); throw t }
+        }
     }
     Box(Modifier.fillMaxSize().background(Color(0xFF0E0C0F))) {
         if (ctrl.extended) {
