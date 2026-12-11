@@ -14,7 +14,7 @@ Date: 2026-12-09. Environment: Linux x86-64 container (Intel Xeon 2.1 GHz, 4 cor
 | JVM `ui` (Compose Desktop) | 4 | ✅ | rendering, pointer input, extended screens with the real engine |
 | Python `validate_samples.py` | 500 files | ✅ "OK: 500 samples validated" | soundbank |
 | `firmware-simulator` `TextTest` | 2 | ✅ | platform-neutral number formatting matches `String.format` |
-| **Web** `web/tools/smoke_test.js` (headless Chromium, production bundle) | 8 checks | ✅ ALL PASSED (2026-12-11) | page loads; pad 1 sounds (voices > 0, peak > 0.01); Play/Stop run/stop the sequencer; demo song plays with audio; song WAV (17.6 MB, `RIFF`) and pattern MIDI (`MThd`) download; `/storage` survives a reload (IndexedDB); no console errors |
+| **Web** `web/tools/smoke_test.js` (headless Chromium, production bundle) | 8 checks | ✅ ALL PASSED (2026-12-11; locally and on GitHub Actions with Chromium 153); ❌ Chromium 131: UI throws at start-up, informational CI step | page loads; pad 1 sounds (voices > 0, peak > 0.01); Play/Stop run/stop the sequencer; demo song plays with audio; song WAV (17.6 MB, `RIFF`) and pattern MIDI (`MThd`) download; `/storage` survives a reload (IndexedDB); no console errors |
 | **Android (`:app`)** | build | ✅ `assembleDebug` on GitHub Actions (run 48490050590, Ubuntu runner, SDK 35, NDK 27.2) | compiles incl. shared UI, JNI + Oboe; **not run on a device** |
 
 Run commands: `./gradlew test`, `build-host/e2tests`, `python3 tools/validate_samples.py --dir app/src/main/assets/soundbank`.
@@ -44,7 +44,8 @@ Run commands: `./gradlew test`, `build-host/e2tests`, `python3 tools/validate_sa
 
 ## Web version: not tested
 
-* Firefox, Safari and real laptops (only headless Chromium on Linux). Audio output was checked through the engine's
+* Firefox, Safari and real laptops (only headless Chromium on Linux). Old Chromium 131 fails (see above), so older
+  browsers are not supported. Audio output was checked through the engine's
   status (voices, peak level), not by listening.
 * Audio latency in the browser (depends on browser and OS; AudioWorklet with 128-frame blocks).
 

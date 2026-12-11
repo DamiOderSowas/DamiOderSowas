@@ -26,7 +26,7 @@ Tipp: In den Einstellungen gibt es **Shift einrastend**. Dann schaltet ein Tipp 
 
 ### Web-Version am Laptop
 
-* Seite in einem aktuellen **Chrome, Edge oder Firefox** öffnen. Beim ersten Mal werden ca. 61 MB geladen.
+* Seite in einem **aktuellen Chrome oder Edge** öffnen (Firefox/Safari ungetestet, sehr alte Browserversionen laufen nicht). Beim ersten Mal werden ca. 61 MB geladen.
 * Der **Ton startet nach dem ersten Klick** (Vorgabe der Browser).
 * Maus: Taster und Pads anklicken, Drehregler mit gedrückter Maustaste senkrecht ziehen.
 * Mit einer Maus kann man nur eine Stelle gleichzeitig drücken. Für Shift-Kombinationen deshalb in den

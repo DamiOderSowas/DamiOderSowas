@@ -17,7 +17,7 @@
 | JNI bridge | ✅ tested on the host JVM against the real engine |
 | Compose UI (device panel + 10 extended screens) | ✅ compiled and tested with Compose Desktop (screenshots, pointer input) |
 | Content: 500 CC0 WAVs, 60 demo patterns, 12 songs, 54 kick + 56 synth presets, 30 lessons DE/EN | ✅ validated |
-| **Web version** (Kotlin/Wasm + Compose Multiplatform 1.7, engine via Emscripten, AudioWorklet) | ✅ builds and passes a headless-Chromium smoke test (pad sound, sequencer, demo song, WAV/MIDI export, storage); published by `.github/workflows/electribesim-web.yml` to the `gh-pages` branch. Tested only in headless Chromium so far, not in Firefox/Safari or on a real laptop |
+| **Web version** (Kotlin/Wasm + Compose Multiplatform 1.7, engine via Emscripten, AudioWorklet) | ✅ builds and passes a headless-Chromium smoke test (pad sound, sequencer, demo song, WAV/MIDI export, storage); published by `.github/workflows/electribesim-web.yml` to the `gh-pages` branch. Tested only in headless Chromium (current version passes, Chromium 131 does not), not in Firefox/Safari or on a real laptop |
 | **Android APK** | ✅ builds on GitHub Actions (`.github/workflows/electribesim-android.yml`, artifact `ElectribeSim-debug-apk`); ⚠️ **not yet run on a device** |
 
 Details: [Feature matrix](docs/FEATURE_MATRIX.md) · [Test report](docs/TEST_REPORT.md) · [Performance](docs/PERFORMANCE_REPORT.md)

@@ -26,7 +26,7 @@ Tip: Settings → **Shift lock** makes Shift latch: tap once for on, again for o
 
 ### Web version on a laptop
 
-* Open the page in a current **Chrome, Edge or Firefox**. The first visit downloads about 61 MB.
+* Open the page in a **current Chrome or Edge** (Firefox/Safari untested; very old browser versions do not work). The first visit downloads about 61 MB.
 * **Sound starts after the first click** (a browser rule).
 * Mouse: click buttons and pads, drag knobs vertically with the button held.
 * A mouse presses one spot at a time, so turn on **Shift lock** in Settings for Shift combinations. Touch-screen

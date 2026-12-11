@@ -85,7 +85,8 @@ How it runs in the browser (`web/src/wasmJsMain/resources/`):
   both, real-time-only commands (play, notes, …) only to the worklet; the transport status comes back from the worklet.
 * Browsers start audio only after a user gesture: the first click or key press resumes the `AudioContext`.
 * Exports become browser downloads; WAV import uses the file picker; MIDI input uses Web MIDI (Chrome/Edge).
-* Requires WebAssembly GC: Chrome/Edge 119+, Firefox 120+, Safari 18.2+.
+* Needs a **current browser**. Tested in CI: headless Chromium 153 passes the smoke test; Chromium 131 (Nov 2024)
+  loads but the UI throws at start-up (cause not found yet). Firefox and Safari are not tested.
 
 **CI:** `.github/workflows/electribesim-web.yml` builds the production bundle, runs the smoke test in headless
 Chromium and force-pushes the site to the branch `gh-pages` (a single commit holding only the generated files).
