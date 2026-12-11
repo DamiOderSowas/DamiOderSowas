@@ -9,7 +9,11 @@ const [dir, out = 'smoke'] = process.argv.slice(2);
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.wasm': 'application/wasm', '.json': 'application/json', '.ttf': 'font/ttf' };
 
 const failures = [];
-const check = (ok, what, detail) => { console.log((ok ? 'PASS ' : 'FAIL ') + what + (detail ? '  ' + detail : '')); if (!ok) failures.push(what); };
+const ci = !!process.env.GITHUB_ACTIONS;
+const check = (ok, what, detail) => {
+  console.log((ok ? 'PASS ' : 'FAIL ') + what + (detail ? '  ' + detail : ''));
+  if (!ok) { failures.push(what); if (ci) console.log(`::error::smoke test: ${what} ${detail || ''}`.slice(0, 900)); }
+};
 
 const srv = http.createServer((req, res) => {
   let p = path.join(dir, decodeURIComponent(req.url.split('?')[0])); if (p.endsWith('/')) p += 'index.html';
