@@ -34,6 +34,22 @@ const srv = http.createServer((req, res) => {
     await loaded();
     console.log('loaded in', Date.now() - t0, 'ms');
     await pg.waitForTimeout(1500);
+    // diagnostics: rendering surface, WebGL, audio, and the engine without the UI in between
+    const diag = await pg.evaluate(async () => {
+      const c = document.querySelector('canvas');
+      const gl = document.createElement('canvas').getContext('webgl2');
+      const before = E2.statusInt(4);
+      E2.resumeAudio();
+      E2.command(6, 0, 60, 100, 0, 0, 0, 0);   // note on, part 1
+      await new Promise((r) => setTimeout(r, 300));
+      const r = { canvas: c ? `${c.width}x${c.height}` : 'none', webgl2: !!gl, renderer: gl ? gl.getParameter(gl.RENDERER) : '',
+        audio: E2.audioState(), ready: E2.audioReady(), voicesBefore: before, voicesAfterNoteOn: E2.statusInt(4), err: E2.lastError() };
+      E2.command(8, 0, 0, 0, 0, 0, 0, 0);
+      return r;
+    });
+    console.log('diagnostics', JSON.stringify(diag));
+    if (ci) console.log('::notice::smoke diagnostics ' + JSON.stringify(diag) + ' early errors: ' + errors.join(' | ').slice(0, 500));
+    await pg.screenshot({ path: out + '_start.png' });
     const st = () => pg.evaluate(() => ({ state: E2.audioState(), playing: E2.statusInt(2), step: E2.statusInt(0), voices: E2.statusInt(4),
       peak: +E2.statusFloat(1).toFixed(3), trig1: E2.statusInt(6), section: E2.statusInt(3) }));
 
