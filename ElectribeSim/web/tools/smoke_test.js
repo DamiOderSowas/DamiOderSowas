@@ -26,8 +26,9 @@ const srv = http.createServer((req, res) => {
   try {
     const pg = await b.newPage({ viewport: { width: 1280, height: 720 }, acceptDownloads: true });
     const errors = [];
-    pg.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
-    pg.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
+    pg.on('console', (m) => { if (m.type() === 'error') errors.push(m.text().slice(0, 1500)); });
+    console.log('browser', b.version());
+    pg.on('pageerror', (e) => errors.push('pageerror: ' + e.message + ' ' + String(e.stack || '').slice(0, 600)));
     const loaded = () => pg.waitForFunction(() => !document.getElementById('loading'), null, { timeout: 120000 });
     const t0 = Date.now();
     await pg.goto(`http://localhost:${srv.address().port}/`);
@@ -48,7 +49,7 @@ const srv = http.createServer((req, res) => {
       return r;
     });
     console.log('diagnostics', JSON.stringify(diag));
-    if (ci) console.log('::notice::smoke diagnostics ' + JSON.stringify(diag) + ' early errors: ' + errors.join(' | ').slice(0, 500));
+    if (ci) console.log('::notice::smoke diagnostics ' + JSON.stringify(diag) + ' early errors: ' + errors.join(' | ').slice(0, 2500) + ' browser ' + b.version());
     await pg.screenshot({ path: out + '_start.png' });
     const st = () => pg.evaluate(() => ({ state: E2.audioState(), playing: E2.statusInt(2), step: E2.statusInt(0), voices: E2.statusInt(4),
       peak: +E2.statusFloat(1).toFixed(3), trig1: E2.statusInt(6), section: E2.statusInt(3) }));

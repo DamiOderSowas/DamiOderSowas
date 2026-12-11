@@ -16,6 +16,16 @@ import kotlin.io.encoding.ExperimentalEncodingApi
 /** Entry point; e2bridge.mjs has loaded content and both engine instances before this runs. */
 @OptIn(ExperimentalComposeUiApi::class, ExperimentalTextApi::class, ExperimentalEncodingApi::class)
 fun main() {
+    try {
+        start()
+    } catch (t: Throwable) {
+        consoleError("ElectribeSim start failed: " + t.stackTraceToString())
+        throw t
+    }
+}
+
+@OptIn(ExperimentalComposeUiApi::class, ExperimentalTextApi::class, ExperimentalEncodingApi::class)
+private fun start() {
     val ctrl = AppController(WebPlatform(), WebEngine())
     ctrl.startEngine()
     if (!ctrl.audioRunning) ctrl.showToast("Audio: " + e2LastError())

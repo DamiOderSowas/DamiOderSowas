@@ -45,3 +45,4 @@ internal fun hideLoadingScreen(): Unit = js("document.getElementById('loading')?
 
 internal fun lines(s: String): List<String> = s.split('\n').filter { it.isNotEmpty() }
 internal fun e2FontBase64(): String = js("E2.fontBase64()")
+internal fun consoleError(msg: String): Unit = js("console.error(msg)")
