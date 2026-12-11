@@ -12,7 +12,9 @@ import android.os.Looper
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.provider.MediaStore
+import de.electribesim.engine.JvmFiles
 import de.electribesim.engine.NativeEngine
+import de.electribesim.firmware.E2Engine
 import de.electribesim.ui.Platform
 import java.io.File
 
@@ -26,9 +28,14 @@ class AndroidPlatform(private val activity: MainActivity) : Platform {
 
     override fun readAsset(path: String): String = ctx.assets.open(path).bufferedReader().use { it.readText() }
     override fun listAssets(dir: String): List<String> = ctx.assets.list(dir)?.sorted() ?: emptyList()
-    override val storageDir: File = ctx.filesDir
+    override val storagePath: String = ctx.filesDir.absolutePath
+    override fun listFiles(dir: String, ext: String?) = JvmFiles.listFiles(dir, ext)
+    override fun readText(path: String) = JvmFiles.readText(path)
+    override fun writeText(path: String, text: String) = JvmFiles.writeText(path, text)
+    override fun delete(path: String) = JvmFiles.delete(path)
+    override fun mkdirs(path: String) = JvmFiles.mkdirs(path)
 
-    override fun loadSoundbank(engine: NativeEngine): Int = engine.loadSoundbankAssets(ctx.assets, "soundbank")
+    override fun loadSoundbank(engine: E2Engine): Int = (engine as NativeEngine).loadSoundbankAssets(ctx.assets, "soundbank")
 
     private val canVibrate = vibrator?.hasVibrator() == true
 
@@ -47,7 +54,8 @@ class AndroidPlatform(private val activity: MainActivity) : Platform {
     }
 
     /** Copies an export into the shared Music/ElectribeSim folder (MediaStore on Android 10+). */
-    override fun publishExport(file: File, mimeType: String): String {
+    override fun publishExport(path: String, mimeType: String): String {
+        val file = File(path)
         return if (Build.VERSION.SDK_INT >= 29) {
             val values = ContentValues().apply {
                 put(MediaStore.MediaColumns.DISPLAY_NAME, file.name)
@@ -92,7 +100,7 @@ class AndroidPlatform(private val activity: MainActivity) : Platform {
         return true
     }
 
-    override fun pickWav(onResult: (File?) -> Unit) = activity.pickWav(onResult)
+    override fun pickWav(onResult: (String?) -> Unit) = activity.pickWav { f -> onResult(f?.absolutePath) }
 
     fun close() { openPorts.forEach { runCatching { it.close() } }; openPorts.clear() }
 }

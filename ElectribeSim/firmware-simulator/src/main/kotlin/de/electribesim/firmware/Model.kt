@@ -69,7 +69,7 @@ class PatternData {
     fun isMuted(part: Int) = (muteMask shr part) and 1 == 1
 
     fun toJson(): Map<String, Any?> = linkedMapOf(
-        "format" to "electribesim-pattern", "version" to 1, "name" to name, "tempo" to Math.round(tempo * 10) / 10.0,
+        "format" to "electribesim-pattern", "version" to 1, "name" to name, "tempo" to kotlin.math.round(tempo * 10) / 10.0,
         "swing" to swing, "length" to length, "beat" to BEATS[beat], "key" to key, "scale" to scale, "chordSet" to chordSet,
         "gateArp" to gateArp, "mfxType" to mfxType, "mfxHold" to mfxHold, "alt1314" to alt1314, "alt1516" to alt1516,
         "grooveType" to grooveType, "grooveDepth" to grooveDepth, "chainTo" to chainTo, "chainRepeat" to chainRepeat,

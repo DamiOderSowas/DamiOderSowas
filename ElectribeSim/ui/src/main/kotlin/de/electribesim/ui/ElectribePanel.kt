@@ -15,6 +15,7 @@ import androidx.compose.ui.input.pointer.PointerId
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.text.rememberTextMeasurer
 import de.electribesim.firmware.Param
+import de.electribesim.firmware.nowMillis
 import de.electribesim.hardware.ControlId
 import de.electribesim.hardware.ControlKind
 import de.electribesim.hardware.HardwareLayout
@@ -73,10 +74,10 @@ fun ElectribePanel(ctrl: AppController, view: PanelViewState, modifier: Modifier
                                     ch.consume()
                                     onDown(ctrl, view, id, nx, ny, ch.pressure)
                                 } else if (tracked.count { it.value.control == null } == 1 &&
-                                    ev.changes.size == 1 && System.currentTimeMillis() - lastTapTime < 300) {
+                                    ev.changes.size == 1 && nowMillis() - lastTapTime < 300) {
                                     view.reset()
                                 }
-                                if (id == null) lastTapTime = System.currentTimeMillis()
+                                if (id == null) lastTapTime = nowMillis()
                             }
                             ch.pressed && ch.previousPressed -> {
                                 val t = tracked[ch.id] ?: continue
@@ -120,7 +121,7 @@ fun ElectribePanel(ctrl: AppController, view: PanelViewState, modifier: Modifier
         @Suppress("UNUSED_VARIABLE") val tick = ctrl.frame   // redraw every frame
         val g = view.geometry(size.width, size.height)
         val hl = ctrl.runner?.highlights()?.toSet() ?: emptySet()
-        renderer.draw(this, g, fw, System.currentTimeMillis(), hl, view.touchPoint, view.valueRotation)
+        renderer.draw(this, g, fw, nowMillis(), hl, view.touchPoint, view.valueRotation)
     }
 }
 

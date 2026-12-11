@@ -48,6 +48,6 @@ object Tables {
     fun noteName(midi: Int) = "${KEY_NAMES[((midi % 12) + 12) % 12]}${midi / 12 - 1}"
 
     val GATE_ARP_NAMES: List<String> = buildList {
-        for (d in listOf("16", "8", "32", "16T", "8T")) for (r in 1..10) add("Gate $d-${"%02d".format(r)}")
+        for (d in listOf("16", "8", "32", "16T", "8T")) for (r in 1..10) add("Gate $d-${r.zp(2)}")
     }
 }

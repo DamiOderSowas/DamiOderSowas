@@ -41,6 +41,11 @@ tools/*.py: generate the soundbank (500 WAV + index.json) and all JSON content
 | `engine-jni` | Kotlin/JVM + JNI | firmware, host `libe2jni.so` for tests | yes |
 | `ui` | Kotlin + Compose (Desktop 1.5 on JVM, Jetpack Compose on Android) | engine-jni | yes (desktop) |
 | `app` | Kotlin Android | all of the above, Oboe 1.9 | **no**, needs the SDK and NDK |
+| `web` (separate Gradle build) | Kotlin/Wasm + Compose Multiplatform 1.7, JS, C++ via Emscripten | sources of hardware, firmware, ui | yes (needs Emscripten) |
+
+The firmware and the shared UI use no JVM-only APIs (formatting via `Text.kt`, files via path strings in
+`Platform`, the engine via the `E2Engine` interface), so the same sources compile for the JVM and for WebAssembly.
+`E2Engine` is implemented by `NativeEngine` (JNI) and `WebEngine` (JS bridge to the WebAssembly engine).
 
 `settings.gradle.kts` includes `:app` only when an SDK is configured (`ANDROID_HOME` or `local.properties`).
 

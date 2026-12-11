@@ -1,6 +1,31 @@
 package de.electribesim.engine
 
-import de.electribesim.firmware.EngineBridge
+import de.electribesim.firmware.E2Engine
+import de.electribesim.firmware.EngineCommands
+import de.electribesim.firmware.EngineCommands.C_PLAY
+import de.electribesim.firmware.EngineCommands.C_STOP
+import de.electribesim.firmware.EngineCommands.C_SET_TEMPO
+import de.electribesim.firmware.EngineCommands.C_SET_PARAM
+import de.electribesim.firmware.EngineCommands.C_NOTE_ON
+import de.electribesim.firmware.EngineCommands.C_NOTE_OFF
+import de.electribesim.firmware.EngineCommands.C_ALL_NOTES_OFF
+import de.electribesim.firmware.EngineCommands.C_SELECT_PATTERN
+import de.electribesim.firmware.EngineCommands.C_SET_MUTE
+import de.electribesim.firmware.EngineCommands.C_SET_SOLO
+import de.electribesim.firmware.EngineCommands.C_MFX_TOUCH
+import de.electribesim.firmware.EngineCommands.C_MFX_TYPE
+import de.electribesim.firmware.EngineCommands.C_MFX_HOLD
+import de.electribesim.firmware.EngineCommands.C_SET_MOTION
+import de.electribesim.firmware.EngineCommands.C_CLEAR_MOTION
+import de.electribesim.firmware.EngineCommands.C_SET_PATTERN_VALUE
+import de.electribesim.firmware.EngineCommands.C_MASTER_VOLUME
+import de.electribesim.firmware.EngineCommands.C_PLAY_SONG
+import de.electribesim.firmware.EngineCommands.C_SET_POLY_LIMIT
+import de.electribesim.firmware.EngineCommands.C_PREVIEW
+import de.electribesim.firmware.EngineCommands.C_TOUCH_KEY
+import de.electribesim.firmware.EngineCommands.C_SET_TOUCH_MODE
+import de.electribesim.firmware.EngineCommands.C_SET_CHAIN_ENABLED
+import de.electribesim.firmware.EngineCommands.C_RESET_MOTION_OVERRIDES
 import de.electribesim.firmware.Json
 import de.electribesim.firmware.Param
 import de.electribesim.firmware.PatternData
@@ -14,7 +39,7 @@ import de.electribesim.firmware.StepData
  *
  * Not thread safe: use from one control thread.
  */
-class NativeEngine(sampleRate: Int = 44100) : EngineBridge, AutoCloseable {
+class NativeEngine(sampleRate: Int = 44100) : E2Engine, AutoCloseable {
     private var h: Long = nCreate(sampleRate)
     private val st = IntArray(6)
     private val stF = FloatArray(3 + 16)
@@ -24,30 +49,30 @@ class NativeEngine(sampleRate: Int = 44100) : EngineBridge, AutoCloseable {
     private var polledPlaying = false
 
     // ---------------------------------------------------------------- lifecycle
-    fun start(lowLatency: Boolean = true, bufferBursts: Int = 2) = nStart(h, lowLatency, bufferBursts)
-    fun stopAudio() = nStop(h)
+    override fun start(lowLatency: Boolean, bufferBursts: Int) = nStart(h, lowLatency, bufferBursts)
+    override fun stopAudio() = nStop(h)
     override fun close() { if (h != 0L) { nDestroy(h); h = 0 } }
-    val lastError: String get() = nLastError(h)
+    override val lastError: String get() = nLastError(h)
 
     // ---------------------------------------------------------------- content
     fun loadSoundbankDir(dir: String) = nLoadSoundbankDir(h, dir)
     /** Android: [assetManager] is an android.content.res.AssetManager. */
     fun loadSoundbankAssets(assetManager: Any, dir: String) = nLoadSoundbankAssets(h, assetManager, dir)
-    fun loadSampleFile(number: Int, path: String) = nLoadSampleFile(h, number, path)
-    fun renderKick(number: Int, paramsJson: String, seed: Int = 1) = nRenderKick(h, number, paramsJson, seed)
-    fun renderSynth(number: Int, patchJson: String, note: Int, gateSeconds: Float) = nRenderSynth(h, number, patchJson, note, gateSeconds)
-    fun saveSample(number: Int, path: String) = nSaveSample(h, number, path)
-    fun sampleInfo(number: Int): IntArray = nSampleInfo(h, number)
-    fun sampleWaveform(number: Int, buckets: Int): FloatArray = nSampleWaveform(h, number, buckets)
-    fun loadSong(json: String, firstSlot: Int) = nLoadSong(h, json, firstSlot)
-    fun playSong() { playingCmd = true; cmd(C_PLAY_SONG) }
-    fun preview(sample: Int, note: Int = 60) = cmd(C_PREVIEW, sample, note)
+    override fun loadSampleFile(number: Int, path: String) = nLoadSampleFile(h, number, path)
+    override fun renderKick(number: Int, paramsJson: String, seed: Int) = nRenderKick(h, number, paramsJson, seed)
+    override fun renderSynth(number: Int, patchJson: String, note: Int, gateSeconds: Float) = nRenderSynth(h, number, patchJson, note, gateSeconds)
+    override fun saveSample(number: Int, path: String) = nSaveSample(h, number, path)
+    override fun sampleInfo(number: Int): IntArray = nSampleInfo(h, number)
+    override fun sampleWaveform(number: Int, buckets: Int): FloatArray = nSampleWaveform(h, number, buckets)
+    override fun loadSong(json: String, firstSlot: Int) = nLoadSong(h, json, firstSlot)
+    override fun playSong() { playingCmd = true; cmd(C_PLAY_SONG) }
+    override fun preview(sample: Int, note: Int) = cmd(C_PREVIEW, sample, note)
     fun renderOffline(frames: Int): FloatArray? = nRenderOffline(h, frames)
-    fun exportPatternWav(slot: Int, loops: Int, path: String, format: Int = 0, soloPart: Int = -1) = nExportWav(h, 0, slot, loops, soloPart, path, format)
-    fun exportSongWav(path: String, format: Int = 0, soloPart: Int = -1) = nExportWav(h, 1, 0, 1, soloPart, path, format)
-    fun exportMidi(slot: Int, loops: Int, path: String) = nExportMidi(h, slot, loops, path)
-    fun outputInfo(): IntArray = nOutputInfo(h)
-    fun collectGarbage() = nCollectGarbage(h)
+    override fun exportPatternWav(slot: Int, loops: Int, path: String, format: Int, soloPart: Int) = nExportWav(h, 0, slot, loops, soloPart, path, format)
+    override fun exportSongWav(path: String, format: Int, soloPart: Int) = nExportWav(h, 1, 0, 1, soloPart, path, format)
+    override fun exportMidi(slot: Int, loops: Int, path: String) = nExportMidi(h, slot, loops, path)
+    override fun outputInfo(): IntArray = nOutputInfo(h)
+    override fun collectGarbage() = nCollectGarbage(h)
 
     // ---------------------------------------------------------------- EngineBridge
     override fun play() { playingCmd = true; cmd(C_PLAY) }
@@ -79,10 +104,10 @@ class NativeEngine(sampleRate: Int = 44100) : EngineBridge, AutoCloseable {
     override fun setChainEnabled(on: Boolean) = cmd(C_SET_CHAIN_ENABLED, b = if (on) 1 else 0).let { }
     override fun jumpToStep(step: Int) = cmd(C_JUMP_STEP, step).let { }
     override fun setPolyphony(voices: Int) = cmd(C_SET_POLY_LIMIT, voices).let { }
-    fun resetMotionOverrides() = cmd(C_RESET_MOTION_OVERRIDES)
+    override fun resetMotionOverrides() = cmd(C_RESET_MOTION_OVERRIDES)
 
     /** Refresh the engine status (call once per UI frame, before Firmware.tick()). */
-    fun pollStatus() {
+    override fun pollStatus() {
         nStatus(h, st, stF); nPartTriggers(h, trig)
         val p = st[2] != 0
         if (polledPlaying && !p) playingCmd = false     // engine stopped by itself (song end)
@@ -95,30 +120,17 @@ class NativeEngine(sampleRate: Int = 44100) : EngineBridge, AutoCloseable {
     override fun currentPattern() = st[1]
     override fun partTriggerCount(part: Int) = trig[part]
     override fun partPeak(part: Int) = stF[3 + part]
-    fun songSection() = st[3]
-    fun activeVoices() = st[4]
-    fun loops() = st[5]
-    fun masterPeak() = maxOf(stF[1], stF[2])
+    override fun songSection() = st[3]
+    override fun activeVoices() = st[4]
+    override fun loops() = st[5]
+    override fun masterPeak() = maxOf(stF[1], stF[2])
 
     private fun cmd(type: Int, a: Int = 0, b: Int = 0, c: Int = 0, d: Int = 0, i1: Int = 0, f1: Float = 0f, f2: Float = 0f): Boolean =
         nCommand(h, type, a, b, c, d, i1, f1, f2)
 
     companion object {
-        // e2::CmdType
-        const val C_PLAY = 0; const val C_STOP = 1; const val C_SET_TEMPO = 2; const val C_SET_PARAM = 3
-        const val C_SET_STEP = 4; const val C_CLEAR_STEP = 5; const val C_NOTE_ON = 6; const val C_NOTE_OFF = 7
-        const val C_ALL_NOTES_OFF = 8; const val C_SELECT_PATTERN = 9; const val C_COMMIT_STAGED = 10
-        const val C_SET_MUTE = 11; const val C_SET_SOLO = 12; const val C_MFX_TOUCH = 13; const val C_MFX_TYPE = 14
-        const val C_MFX_HOLD = 15; const val C_MFX_ON = 16; const val C_SET_MOTION = 17; const val C_CLEAR_MOTION = 18
-        const val C_SET_PATTERN_VALUE = 19; const val C_MASTER_VOLUME = 20; const val C_PLAY_SONG = 21
-        const val C_SET_POLY_LIMIT = 22; const val C_PREVIEW = 23; const val C_TOUCH_KEY = 24; const val C_SET_TOUCH_MODE = 25
-        const val C_SET_CHAIN_ENABLED = 26; const val C_RESET_MOTION_OVERRIDES = 27; const val C_JUMP_STEP = 28
-
-        val COMMAND_NAMES = listOf("C_PLAY", "C_STOP", "C_SET_TEMPO", "C_SET_PARAM", "C_SET_STEP", "C_CLEAR_STEP", "C_NOTE_ON",
-            "C_NOTE_OFF", "C_ALL_NOTES_OFF", "C_SELECT_PATTERN", "C_COMMIT_STAGED", "C_SET_MUTE", "C_SET_SOLO", "C_MFX_TOUCH",
-            "C_MFX_TYPE", "C_MFX_HOLD", "C_MFX_ON", "C_SET_MOTION", "C_CLEAR_MOTION", "C_SET_PATTERN_VALUE", "C_MASTER_VOLUME",
-            "C_PLAY_SONG", "C_SET_POLY_LIMIT", "C_PREVIEW", "C_TOUCH_KEY", "C_SET_TOUCH_MODE", "C_SET_CHAIN_ENABLED",
-            "C_RESET_MOTION_OVERRIDES", "C_JUMP_STEP")
+        val COMMAND_NAMES get() = EngineCommands.NAMES
+        const val C_JUMP_STEP = EngineCommands.C_JUMP_STEP
 
         /** Android: System.loadLibrary("e2jni"); host tests: System.load(path). */
         fun load(path: String? = null) { if (path != null) System.load(path) else System.loadLibrary("e2jni") }

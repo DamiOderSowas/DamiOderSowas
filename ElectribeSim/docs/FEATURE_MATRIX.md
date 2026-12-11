@@ -66,6 +66,17 @@ Origin values:
 | Synth presets | ≥ 50 | 56 | ✅ |
 | Lessons DE/EN | 30 | 30 | ✅ |
 
+## Web version (extension: platform)
+
+| Feature | Status | Evidence |
+|---|---|---|
+| Whole app in the browser (same firmware + UI sources, Kotlin/Wasm, Compose Multiplatform 1.7) | ✅ headless Chromium | `web/tools/smoke_test.js` |
+| C++ engine as WebAssembly, real-time audio in an AudioWorklet | ✅ voices/peak checked via engine status | smoke test "pad 1 plays a sound", "demo song plays" |
+| Exports (WAV, MIDI) as downloads | ✅ | smoke test downloads + checks file headers |
+| Projects / user samples stored in IndexedDB | ✅ | smoke test "storage persists across reload" |
+| WAV import via file picker, Web MIDI input | 🟡 implemented, not exercised by a test | `WebPlatform.kt`, `e2bridge.mjs` |
+| Firefox, Safari, real laptops, audio latency | ❓ not tested | — |
+
 ## Not done / limits (honest list)
 
 * **The APK compiles** (GitHub Actions, all tests green there too), but **nothing has run on an Android device yet**. The Oboe output, `AndroidPlatform` (MediaStore, MIDI, haptics, file picker) and the UI on Android are therefore **untested at runtime**.

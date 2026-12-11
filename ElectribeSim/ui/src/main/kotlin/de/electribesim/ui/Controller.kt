@@ -5,7 +5,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
-import de.electribesim.engine.NativeEngine
+import de.electribesim.firmware.E2Engine
 import de.electribesim.firmware.EngineBridge
 import de.electribesim.firmware.Firmware
 import de.electribesim.firmware.Json
@@ -18,7 +18,8 @@ import de.electribesim.firmware.PatternData
 import de.electribesim.firmware.PatternField
 import de.electribesim.firmware.Project
 import de.electribesim.firmware.StepData
-import java.io.File
+import de.electribesim.firmware.nowMillis
+import de.electribesim.firmware.zp
 
 data class SampleEntry(val number: Int, val name: String, val category: String, val subcategory: String, val rootNote: Int)
 data class DemoEntry(val file: String, val name: String, val style: String, val tempo: Double)
@@ -38,7 +39,7 @@ class AppSettings {
  * Glue between UI, firmware and engine. All methods run on the UI thread.
  * [engine] is null when no native library is available (UI previews).
  */
-class AppController(val platform: Platform, val engine: NativeEngine?) {
+class AppController(val platform: Platform, val engine: E2Engine?) {
     private val bridge: EngineBridge = engine ?: NullEngine()
 
     var fw by mutableStateOf(Firmware(Project(), bridge))
@@ -66,9 +67,10 @@ class AppController(val platform: Platform, val engine: NativeEngine?) {
     val lessons: List<Lesson>
     val userSampleNames = HashMap<Int, String>()
 
-    private val projectsDir get() = File(platform.storageDir, "projects").apply { mkdirs() }
-    private val userSamplesDir get() = File(platform.storageDir, "samples").apply { mkdirs() }
-    val exportDir get() = File(platform.storageDir, "export").apply { mkdirs() }
+    private fun dir(name: String) = "${platform.storagePath}/$name".also { platform.mkdirs(it) }
+    private val projectsDir get() = dir("projects")
+    private val userSamplesDir get() = dir("samples")
+    val exportDir get() = dir("export")
 
     init {
         val idx = Json.parse(platform.readAsset("soundbank/index.json")) as Map<*, *>
@@ -101,9 +103,10 @@ class AppController(val platform: Platform, val engine: NativeEngine?) {
         val e = engine ?: return
         samplesLoaded = platform.loadSoundbank(e)
         // user samples persisted as WAV in storage/samples/NNN.wav
-        userSamplesDir.listFiles { f -> f.extension == "wav" }?.forEach { f ->
-            val n = f.nameWithoutExtension.substringBefore('_').toIntOrNull() ?: return@forEach
-            if (e.loadSampleFile(n, f.absolutePath)) userSampleNames[n] = f.nameWithoutExtension.substringAfter('_', "User $n")
+        platform.listFiles(userSamplesDir, "wav").forEach { name ->
+            val base = baseName(name)
+            val n = base.substringBefore('_').toIntOrNull() ?: return@forEach
+            if (e.loadSampleFile(n, "$userSamplesDir/$name")) userSampleNames[n] = base.substringAfter('_', "User $n")
         }
         reloadAllPatternsIntoEngine()
         audioRunning = e.start(settings.lowLatency, settings.bufferBursts)
@@ -117,12 +120,12 @@ class AppController(val platform: Platform, val engine: NativeEngine?) {
         fw.tick()
         runner?.checkState()
         frame++
-        if (toast != null && System.currentTimeMillis() > toastUntil) toast = null
+        if (toast != null && nowMillis() > toastUntil) toast = null
     }
 
     fun haptic(strong: Boolean = false) { if (fw.project.global.haptics) platform.haptic(strong) }
 
-    fun showToast(msg: String) { toast = msg; toastUntil = System.currentTimeMillis() + 2500 }
+    fun showToast(msg: String) { toast = msg; toastUntil = nowMillis() + 2500 }
 
     private fun installFirmware(p: Project) {
         runner?.close(); runner = null
@@ -147,28 +150,28 @@ class AppController(val platform: Platform, val engine: NativeEngine?) {
 
     fun newProject() { bridge.stop(); installFirmware(Project()); showToast(S["new"]) }
 
-    fun listProjects(): List<String> = projectsDir.listFiles { f -> f.extension == "e2sim" }?.map { it.nameWithoutExtension }?.sorted() ?: emptyList()
+    fun listProjects(): List<String> = platform.listFiles(projectsDir, "e2sim").map { baseName(it) }.sorted()
 
     fun saveProject(name: String) {
         val clean = name.trim().ifEmpty { "Projekt" }.replace(Regex("[^A-Za-z0-9 _-]"), "_")
         fw.project.name = clean
-        File(projectsDir, "$clean.e2sim").writeText(Json.write(fw.project.toJson(), 1))
+        platform.writeText("$projectsDir/$clean.e2sim", Json.write(fw.project.toJson(), 1))
+        platform.persist()
         settings.lastProject = clean; saveSettings()
         revision++
         showToast(S["project_saved"] + ": " + clean)
     }
 
     fun loadProject(name: String) {
-        val f = File(projectsDir, "$name.e2sim")
-        if (!f.exists()) return
+        val text = platform.readText("$projectsDir/$name.e2sim") ?: return
         bridge.stop()
-        installFirmware(Project.fromJson(Json.parse(f.readText())))
+        installFirmware(Project.fromJson(Json.parse(text)))
         reloadAllPatternsIntoEngine()
         settings.lastProject = name; saveSettings()
         showToast(S["project_loaded"] + ": " + name)
     }
 
-    fun deleteProject(name: String) { File(projectsDir, "$name.e2sim").delete(); revision++ }
+    fun deleteProject(name: String) { platform.delete("$projectsDir/$name.e2sim"); platform.persist(); revision++ }
 
     fun loadDemoPattern(d: DemoEntry, slot: Int) {
         val p = PatternData.fromJson(Json.parse(platform.readAsset("patterns/${d.file}")))
@@ -208,19 +211,19 @@ class AppController(val platform: Platform, val engine: NativeEngine?) {
     fun exportPattern(loops: Int, format: Int): String? {
         val e = engine ?: return null
         e.loadPattern(fw.slot, fw.pattern)
-        val f = File(exportDir, "${safe(fw.pattern.name)}_P%03d.wav".format(fw.slot + 1))
-        return if (e.exportPatternWav(fw.slot, loops, f.absolutePath, format)) platform.publishExport(f, "audio/wav") else null
+        val f = "$exportDir/${safe(fw.pattern.name)}_P${(fw.slot + 1).zp(3)}.wav"
+        return if (e.exportPatternWav(fw.slot, loops, f, format)) platform.publishExport(f, "audio/wav") else null
     }
 
     fun exportStems(loops: Int, format: Int): Int {
         val e = engine ?: return 0
         e.loadPattern(fw.slot, fw.pattern)
-        val dir = File(exportDir, "${safe(fw.pattern.name)}_stems").apply { mkdirs() }
+        val dir = "$exportDir/${safe(fw.pattern.name)}_stems".also { platform.mkdirs(it) }
         var n = 0
         for (p in 0 until 16) {
             if (!fw.pattern.parts[p].hasSteps() || fw.pattern.isMuted(p)) continue
-            val f = File(dir, "part%02d_%s.wav".format(p + 1, safe(sampleName(fw.pattern.parts[p][Param.SAMPLE]))))
-            if (e.exportPatternWav(fw.slot, loops, f.absolutePath, format, soloPart = p)) { platform.publishExport(f, "audio/wav"); n++ }
+            val f = "$dir/part${(p + 1).zp(2)}_${safe(sampleName(fw.pattern.parts[p][Param.SAMPLE]))}.wav"
+            if (e.exportPatternWav(fw.slot, loops, f, format, soloPart = p)) { platform.publishExport(f, "audio/wav"); n++ }
         }
         return n
     }
@@ -228,15 +231,15 @@ class AppController(val platform: Platform, val engine: NativeEngine?) {
     fun exportSong(format: Int): String? {
         val e = engine ?: return null
         if (songName == null) return null
-        val f = File(exportDir, "${safe(songName!!)}.wav")
-        return if (e.exportSongWav(f.absolutePath, format)) platform.publishExport(f, "audio/wav") else null
+        val f = "$exportDir/${safe(songName!!)}.wav"
+        return if (e.exportSongWav(f, format)) platform.publishExport(f, "audio/wav") else null
     }
 
     fun exportMidi(loops: Int): String? {
         val e = engine ?: return null
         e.loadPattern(fw.slot, fw.pattern)
-        val f = File(exportDir, "${safe(fw.pattern.name)}_P%03d.mid".format(fw.slot + 1))
-        return if (e.exportMidi(fw.slot, loops, f.absolutePath)) platform.publishExport(f, "audio/midi") else null
+        val f = "$exportDir/${safe(fw.pattern.name)}_P${(fw.slot + 1).zp(3)}.mid"
+        return if (e.exportMidi(fw.slot, loops, f)) platform.publishExport(f, "audio/midi") else null
     }
 
     private fun safe(s: String) = s.replace(Regex("[^A-Za-z0-9_-]+"), "_").trim('_').ifEmpty { "pattern" }
@@ -258,17 +261,18 @@ class AppController(val platform: Platform, val engine: NativeEngine?) {
         return true
     }
 
-    fun importWav(file: File, slot: Int): Boolean {
+    fun importWav(path: String, slot: Int): Boolean {
         val e = engine ?: return false
-        if (!e.loadSampleFile(slot, file.absolutePath)) { showToast(S["failed"] + ": " + e.lastError); return false }
-        persistUserSample(slot, file.nameWithoutExtension)
+        if (!e.loadSampleFile(slot, path)) { showToast(S["failed"] + ": " + e.lastError); return false }
+        persistUserSample(slot, baseName(path))
         return true
     }
 
     private fun persistUserSample(slot: Int, name: String) {
         val clean = name.replace(Regex("[^A-Za-z0-9 _-]"), "").take(24)
-        userSamplesDir.listFiles { f -> f.name.startsWith("${slot}_") }?.forEach { it.delete() }
-        engine?.saveSample(slot, File(userSamplesDir, "${slot}_$clean.wav").absolutePath)
+        platform.listFiles(userSamplesDir).filter { it.startsWith("${slot}_") }.forEach { platform.delete("$userSamplesDir/$it") }
+        engine?.saveSample(slot, "$userSamplesDir/${slot}_$clean.wav")
+        platform.persist()
         userSampleNames[slot] = clean
         revision++
     }
@@ -292,17 +296,17 @@ class AppController(val platform: Platform, val engine: NativeEngine?) {
 
     fun setLanguage(l: String) { settings.language = l; S.lang = l; fw.project.global.language = l; saveSettings(); revision++ }
 
-    private val settingsFile get() = File(platform.storageDir, "settings.json")
+    private val settingsFile get() = "${platform.storagePath}/settings.json"
 
     fun saveSettings() {
-        settingsFile.writeText(Json.write(linkedMapOf("language" to settings.language, "lowLatency" to settings.lowLatency,
+        platform.writeText(settingsFile, Json.write(linkedMapOf("language" to settings.language, "lowLatency" to settings.lowLatency,
             "bufferBursts" to settings.bufferBursts, "lastProject" to settings.lastProject)))
+        platform.persist()
     }
 
     private fun loadSettings() {
-        val f = settingsFile
-        if (!f.exists()) return
-        val m = runCatching { Json.parse(f.readText()) as Map<*, *> }.getOrNull() ?: return
+        val text = platform.readText(settingsFile) ?: return
+        val m = runCatching { Json.parse(text) as Map<*, *> }.getOrNull() ?: return
         settings.language = m["language"] as? String ?: "de"
         settings.lowLatency = m["lowLatency"] as? Boolean ?: true
         settings.bufferBursts = (m["bufferBursts"] as? Number)?.toInt() ?: 2

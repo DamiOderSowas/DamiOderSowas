@@ -43,7 +43,7 @@ data class LcdContent(
 class Firmware(
     val project: Project,
     private val engine: EngineBridge,
-    private val clock: () -> Long = System::currentTimeMillis,
+    private val clock: () -> Long = ::nowMillis,
 ) {
     // ------------------------------------------------------------------ state
     var powered = true; private set
@@ -274,7 +274,7 @@ class Firmware(
             val avg = (tapTimes.last() - tapTimes.first()).toDouble() / (tapTimes.size - 1)
             setTempo(60000.0 / avg)
         }
-        popup("Tap Tempo", "%.1f BPM".format(pattern.tempo), -1f)
+        popup("Tap Tempo", "${pattern.tempo.fx(1)} BPM", -1f)
     }
 
     private fun toggleMetronome() {
@@ -283,7 +283,7 @@ class Firmware(
     }
 
     fun setTempo(bpm: Double) {
-        pattern.tempo = (Math.round(bpm.coerceIn(20.0, 300.0) * 10) / 10.0)
+        pattern.tempo = (kotlin.math.round(bpm.coerceIn(20.0, 300.0) * 10) / 10.0)
         engine.setTempo(pattern.tempo)
         dirty = true
     }
@@ -349,7 +349,7 @@ class Firmware(
                 }
                 PadMode.PATTERN_SET -> if (shift) {
                     project.patternSet[i] = slot
-                    popup("Pattern Set", "Pad ${i + 1} = P%03d".format(slot + 1), -1f)
+                    popup("Pattern Set", "Pad ${i + 1} = P${(slot + 1).zp(3)}", -1f)
                 } else selectPattern(project.patternSet[i])
             }
         }
@@ -551,7 +551,7 @@ class Firmware(
     }
 
     fun formatParam(p: Param, v: Int): String = when (p) {
-        Param.SAMPLE -> "%03d".format(v)
+        Param.SAMPLE -> v.zp(3)
         Param.FILTER_TYPE -> Param.FILTER_NAMES[v]
         Param.MOD_TYPE -> Tables.MOD_NAMES.getOrElse(v - 1) { "$v" }
         Param.IFX_TYPE -> Tables.IFX_NAMES.getOrElse(v - 1) { "$v" }
@@ -656,7 +656,7 @@ class Firmware(
             }
             dirty = false
             screen = Screen.MAIN
-            popup("Write", "Saved to P%03d".format(d + 1), -1f)
+            popup("Write", "Saved to P${(d + 1).zp(3)}", -1f)
         } else {
             writeDest = slot
             screen = Screen.WRITE
@@ -714,7 +714,7 @@ class Firmware(
 
     fun menuItems(): List<MenuItem> = when (screen) {
         Screen.PATTERN_MENU -> listOf(
-            MenuItem("Tempo", { "%.1f".format(pattern.tempo) }, { d -> setTempo(pattern.tempo + d) }),
+            MenuItem("Tempo", { pattern.tempo.fx(1) }, { d -> setTempo(pattern.tempo + d) }),
             fieldItem("Swing", PatternField.SWING, { pattern.swing }),
             fieldItem("Length", PatternField.LENGTH, { pattern.length }),
             fieldItem("Beat", PatternField.BEAT, { pattern.beat }, { PatternData.BEATS[it] }),
@@ -727,7 +727,7 @@ class Firmware(
             fieldItem("Groove Depth", PatternField.GROOVE_DEPTH, { pattern.grooveDepth }),
             fieldItem("Alt 13-14", PatternField.ALT1314, { if (pattern.alt1314) 1 else 0 }, { if (it == 1) "On" else "Off" }),
             fieldItem("Alt 15-16", PatternField.ALT1516, { if (pattern.alt1516) 1 else 0 }, { if (it == 1) "On" else "Off" }),
-            fieldItem("Chain To", PatternField.CHAIN_TO, { pattern.chainTo }, { if (it < 0) "Off" else "P%03d".format(it + 1) }),
+            fieldItem("Chain To", PatternField.CHAIN_TO, { pattern.chainTo }, { if (it < 0) "Off" else "P${(it + 1).zp(3)}" }),
             fieldItem("Chain Repeat", PatternField.CHAIN_REPEAT, { pattern.chainRepeat }),
         )
         Screen.PART_MENU -> listOf(Param.VOICE_ASSIGN, Param.MOTION_SEQ, Param.PRIORITY, Param.BPM_SYNC, Param.MFX_SEND, Param.PAD_VELOCITY,
@@ -748,9 +748,9 @@ class Firmware(
 
     fun lcd(): LcdContent {
         if (!powered) return LcdContent("", "", "", blank = true)
-        val header = "P%03d%s  Part%02d  %5.1f".format(slot + 1, if (dirty) "*" else " ", part + 1, pattern.tempo)
+        val header = "P${(slot + 1).zp(3)}${if (dirty) "*" else " "}  Part${(part + 1).zp(2)}  ${pattern.tempo.fx(1).padStart(5)}"
         return when (screen) {
-            Screen.WRITE -> LcdContent("WRITE", "P%03d".format(writeDest + 1), project.patterns[writeDest].name, "Write = OK  Exit = Cancel")
+            Screen.WRITE -> LcdContent("WRITE", "P${(writeDest + 1).zp(3)}", project.patterns[writeDest].name, "Write = OK  Exit = Cancel")
             Screen.PATTERN_MENU, Screen.PART_MENU, Screen.GLOBAL_MENU -> {
                 val items = menuItems(); val it = items[menuIndex]
                 val title = when (screen) { Screen.PATTERN_MENU -> "PATTERN"; Screen.PART_MENU -> "PART ${part + 1}"; else -> "GLOBAL" }
@@ -760,8 +760,8 @@ class Firmware(
                 val pt = popupText
                 if (pt != null && clock() < popupUntil) LcdContent(header, pt.first, pt.second, bar = popupBar, originalMark = popupOrig)
                 else {
-                    val pending = if (pendingSlot >= 0) "next: P%03d".format(pendingSlot + 1) else modeLine()
-                    LcdContent(header, pattern.name, pending, "%03d %s".format(pattern.parts[part][Param.SAMPLE], sampleName(pattern.parts[part][Param.SAMPLE])))
+                    val pending = if (pendingSlot >= 0) "next: P${(pendingSlot + 1).zp(3)}" else modeLine()
+                    LcdContent(header, pattern.name, pending, "${pattern.parts[part][Param.SAMPLE].zp(3)} ${sampleName(pattern.parts[part][Param.SAMPLE])}")
                 }
             }
         }

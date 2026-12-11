@@ -1,8 +1,8 @@
 # ElectribeSim – Benutzerhandbuch (Deutsch)
 
 > **Inoffizieller Simulator.** Nicht von KORG, keine KORG-Firmware, keine KORG-Samples.
-> Hinweis: Die Android-App wurde in der Entwicklungsumgebung nicht gebaut und auf keinem Gerät getestet
-> (siehe docs/TEST_REPORT.md). Die Bedienlogik ist auf dem PC automatisiert getestet.
+> Hinweis: Die Android-App wird auf GitHub Actions gebaut, ist aber noch kaum auf Geräten getestet. Die Web-Version
+> ist in einem automatisierten Chromium-Test geprüft (siehe docs/TEST_REPORT.md).
 
 ## 1. Start
 
@@ -23,6 +23,17 @@
 | Mehrere Finger | alles gleichzeitig möglich (z. B. Shift halten + Pad) |
 
 Tipp: In den Einstellungen gibt es **Shift einrastend**. Dann schaltet ein Tipp Shift ein, ein zweiter wieder aus.
+
+### Web-Version am Laptop
+
+* Seite in einem aktuellen **Chrome, Edge oder Firefox** öffnen. Beim ersten Mal werden ca. 61 MB geladen.
+* Der **Ton startet nach dem ersten Klick** (Vorgabe der Browser).
+* Maus: Taster und Pads anklicken, Drehregler mit gedrückter Maustaste senkrecht ziehen.
+* Mit einer Maus kann man nur eine Stelle gleichzeitig drücken. Für Shift-Kombinationen deshalb in den
+  Einstellungen **Shift einrastend** einschalten. Ein Touchscreen-Laptop kann mehrere Finger gleichzeitig nutzen.
+* Projekte und eigene Samples werden im Browser gespeichert (IndexedDB). Löschen der Website-Daten löscht sie.
+* Exporte (WAV, MIDI) landen im Download-Ordner. Bei „Stems“ fragt der Browser eventuell, ob mehrere Downloads
+  erlaubt sind.
 
 ## 3. Grundlagen
 

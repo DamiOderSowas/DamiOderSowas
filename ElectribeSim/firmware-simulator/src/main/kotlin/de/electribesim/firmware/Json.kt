@@ -19,7 +19,7 @@ object Json {
             is Int, is Long -> sb.append(v)
             is Number -> {
                 val d = v.toDouble()
-                if (d == Math.rint(d) && Math.abs(d) < 1e15) sb.append(d.toLong()) else sb.append(d)
+                if (d == kotlin.math.round(d) && kotlin.math.abs(d) < 1e15) sb.append(d.toLong()) else sb.append(d)
             }
             is Map<*, *> -> {
                 sb.append('{')
@@ -65,7 +65,7 @@ object Json {
                 '\n' -> sb.append("\\n")
                 '\t' -> sb.append("\\t")
                 '\r' -> sb.append("\\r")
-                else -> if (c < ' ') sb.append(String.format("\\u%04x", c.code)) else sb.append(c)
+                else -> if (c < ' ') sb.append("\\u" + c.code.toString(16).padStart(4, '0')) else sb.append(c)
             }
         }
         sb.append('"')

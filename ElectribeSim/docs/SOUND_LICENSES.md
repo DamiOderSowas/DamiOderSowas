@@ -29,7 +29,9 @@ Samples the user imports or renders (Kick Designer, Synth) and the user's projec
 |---|---|---|
 | Oboe (Google) | Apache 2.0 | Android audio output |
 | Jetpack Compose / AndroidX | Apache 2.0 | Android UI |
-| Compose Multiplatform (JetBrains), Skiko | Apache 2.0 | desktop build of the shared UI (tests only) |
+| Compose Multiplatform (JetBrains), Skiko | Apache 2.0 | desktop build of the shared UI (tests) and the web version |
+| Emscripten runtime (musl, libc++, dlmalloc) | MIT / University of Illinois NCSA | web version: the engine compiled to WebAssembly |
+| DejaVu Sans font | Bitstream Vera licence (changes public domain) | web version: fallback font for symbols (`web/src/wasmJsMain/resources/fonts/`, licence text included) |
 | Kotlin standard library | Apache 2.0 | all Kotlin modules |
 | NumPy, SciPy, python-soundfile | BSD | content generation (development only, not in the app) |
 

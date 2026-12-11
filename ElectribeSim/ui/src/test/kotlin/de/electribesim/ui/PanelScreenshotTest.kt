@@ -136,7 +136,7 @@ class PanelScreenshotTest {
             val kick = ctrl.kickPresets[3]
             assertTrue(ctrl.renderKick(kick.data, 501, kick.name))
             assertEquals(kick.name, ctrl.userSampleNames[501])
-            assertTrue(File(ctrl.platform.storageDir, "samples").listFiles()!!.any { it.name.startsWith("501_") })
+            assertTrue(File(ctrl.platform.storagePath, "samples").listFiles()!!.any { it.name.startsWith("501_") })
             val wav = ctrl.exportPattern(1, 0)
             assertTrue(wav != null && File(wav).length() > 100_000, "export $wav")
             assertTrue(ctrl.exportStems(1, 0) > 3)

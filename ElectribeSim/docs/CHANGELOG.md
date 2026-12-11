@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.0 – 2026-12-11
+
+### Added
+- **Web version** for laptops/desktops (`web/`): the same firmware and Compose UI compiled to Kotlin/Wasm, the C++
+  engine compiled to WebAssembly with Emscripten, real-time audio in an AudioWorklet, storage in IndexedDB, exports
+  as downloads, WAV import via file picker, Web MIDI input. Headless-Chromium smoke test; CI publishes the site to
+  the `gh-pages` branch.
+
+### Changed
+- Shared code made platform-neutral: `Text.kt` (number formatting, monotonic clock), `E2Engine` interface,
+  `EngineCommands`, path-based storage in `Platform` (`JvmFiles` on Android/desktop).
+- Extended mode: tab and filter rows wrap instead of scrolling sideways (reachable with a mouse).
+
 ## 0.1.1 – 2026-12-10
 
 ### Fixed

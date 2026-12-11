@@ -1,11 +1,13 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
 package de.electribesim.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -35,6 +37,9 @@ import androidx.compose.ui.unit.dp
 import de.electribesim.firmware.Limits
 import de.electribesim.firmware.Param
 import de.electribesim.firmware.Tables
+import de.electribesim.firmware.fx
+import de.electribesim.firmware.nowMillis
+import de.electribesim.firmware.zp
 import kotlin.math.log10
 import kotlin.math.max
 import kotlin.math.pow
@@ -43,7 +48,7 @@ import kotlin.random.Random
 @Composable
 fun ExtendedPane(ctrl: AppController, modifier: Modifier = Modifier) {
     Column(modifier.background(Ui.bg)) {
-        Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(6.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+        FlowRow(Modifier.fillMaxWidth().padding(6.dp), horizontalArrangement = Arrangement.spacedBy(4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             for (s in ExtScreen.values()) {
                 val key = s.name.lowercase().let { if (it == "samples") "samples" else it }
                 Btn(S[key], selected = ctrl.screen == s) { ctrl.screen = s }
@@ -77,7 +82,7 @@ fun MixerScreen(ctrl: AppController) {
             val part = fw.pattern.parts[p]
             Column(Modifier.fillMaxWidth().padding(vertical = 3.dp).background(if (p == fw.part) Ui.surface2 else Ui.surface, RoundedCornerShape(6.dp)).padding(6.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Txt("%02d".format(p + 1), 13, bold = true, modifier = Modifier.width(24.dp))
+                    Txt((p + 1).zp(2), 13, bold = true, modifier = Modifier.width(24.dp))
                     Txt(ctrl.sampleName(part[Param.SAMPLE]), 12, Ui.dim, modifier = Modifier.weight(1f))
                     // meter
                     val peak = ctrl.engine?.partPeak(p) ?: 0f
@@ -113,7 +118,7 @@ fun SampleScreen(ctrl: AppController) {
     var selected by remember { mutableIntStateOf(fw.pattern.parts[fw.part][Param.SAMPLE]) }
     val rev = ctrl.revision
     Column(Modifier.fillMaxSize()) {
-        Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             for (c in listOf("kick", "bass", "drum", "synth", "fx", "user")) Btn(c, selected = c == category) { category = c }
             Btn(S["import"]) {
                 ctrl.platform.pickWav { f -> if (f != null) { val slot = ctrl.nextFreeUserSlot(); if (ctrl.importWav(f, slot)) { selected = slot; category = "user" } } }
@@ -133,7 +138,7 @@ fun SampleScreen(ctrl: AppController) {
             val sx = size.width * start / 1023f
             drawLine(Ui.warn, Offset(sx, 0f), Offset(sx, size.height), 2f)
         }
-        Txt("%03d %s → Part %d".format(selected, ctrl.sampleName(selected), fw.part + 1), 12)
+        Txt("${selected.zp(3)} ${ctrl.sampleName(selected)} → Part ${fw.part + 1}", 12)
         SliderRow(S["start"], start.toFloat(), 0f, 1023f, { "${it.toInt()}" }, { fw.setParamOf(fw.part, Param.START, it.toInt()) })
         Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
             Btn(S["preview"]) { ctrl.preview(selected) }
@@ -143,13 +148,13 @@ fun SampleScreen(ctrl: AppController) {
             }
         }
         val list = remember(category, rev) {
-            if (category == "user") ctrl.userSampleNames.toSortedMap().map { SampleEntry(it.key, it.value, "user", "", 60) }
+            if (category == "user") ctrl.userSampleNames.entries.sortedBy { it.key }.map { SampleEntry(it.key, it.value, "user", "", 60) }
             else ctrl.samples.filter { it.category == category }
         }
         LazyColumn(Modifier.fillMaxSize().padding(top = 6.dp)) {
             items(list) { s ->
                 ListRow(s.number == selected, { selected = s.number; ctrl.preview(s.number) }) {
-                    Txt("%03d".format(s.number), 12, Ui.dim, modifier = Modifier.width(40.dp))
+                    Txt(s.number.zp(3), 12, Ui.dim, modifier = Modifier.width(40.dp))
                     Txt(s.name, 13, modifier = Modifier.weight(1f))
                     Txt(s.subcategory.replace('_', ' '), 11, Ui.dim)
                 }
@@ -218,7 +223,7 @@ fun ProjectScreen(ctrl: AppController) {
             }
         }
         items(ctrl.demoPatterns) { d ->
-            ListRow(false, { ctrl.loadDemoPattern(d, slot); ctrl.showToast("${d.name} → P%03d".format(slot + 1)) }) {
+            ListRow(false, { ctrl.loadDemoPattern(d, slot); ctrl.showToast("${d.name} → P${(slot + 1).zp(3)}") }) {
                 Txt(d.name, 13, modifier = Modifier.weight(1f))
                 Txt("${d.style} · ${d.tempo.toInt()}", 11, Ui.dim)
             }
@@ -235,7 +240,7 @@ fun ExportScreen(ctrl: AppController) {
     var result by remember { mutableStateOf("") }
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
         Section(S["export"]) {
-            Txt("P%03d %s · %.1f BPM".format(ctrl.fw.slot + 1, ctrl.fw.pattern.name, ctrl.fw.pattern.tempo), 13)
+            Txt("P${(ctrl.fw.slot + 1).zp(3)} ${ctrl.fw.pattern.name} · ${ctrl.fw.pattern.tempo.fx(1)} BPM", 13)
             Stepper(S["loops"], loops, 1, 64) { loops = it }
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                 Txt(S["format"], 12, Ui.dim, modifier = Modifier.width(92.dp))
@@ -269,10 +274,10 @@ val KICK_PARAMS: List<Triple<String, ClosedFloatingPointRange<Float>, String>> =
 )
 
 private fun fmt(v: Float, unit: String) = when {
-    unit == "Hz" && v >= 1000 -> "%.1fk".format(v / 1000)
-    unit == "Hz" -> "%.0f".format(v)
-    unit == "s" -> "%.3f".format(v)
-    else -> "%.2f".format(v)
+    unit == "Hz" && v >= 1000 -> (v / 1000).fx(1) + "k"
+    unit == "Hz" -> v.fx(0)
+    unit == "s" -> v.fx(3)
+    else -> v.fx(2)
 } + unit
 
 @Composable
@@ -310,7 +315,7 @@ fun KickScreen(ctrl: AppController) {
                     // musically constrained: blend two presets of the same style and jitter a little
                     val cat = ctrl.kickPresets[presetIdx].category
                     val pool = ctrl.kickPresets.filter { it.category == cat }
-                    val r = Random(System.nanoTime())
+                    val r = Random(nowMillis() xor Random.Default.nextLong())
                     val a = pool.random(r).data; val b = pool.random(r).data
                     val t = r.nextFloat()
                     for ((k, range, _) in KICK_PARAMS) {
@@ -378,9 +383,9 @@ fun SynthScreen(ctrl: AppController) {
                 Btn(S["render"] + " + " + S["assign"]) { render(true) }
             }
             Stepper(S["note"], note, 24, 96, { Tables.noteName(it) }) { note = it }
-            SliderRow(S["length"], gate, 0.05f, 4f, { "%.2fs".format(it) }, { gate = it })
+            SliderRow(S["length"], gate, 0.05f, 4f, { it.fx(2) + "s" }, { gate = it })
             Stepper(S["user_slot"], slot, Limits.USER_SAMPLE_START, 999) { slot = it }
-            Row(horizontalArrangement = Arrangement.spacedBy(4.dp), modifier = Modifier.horizontalScroll(rememberScrollState())) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 listOf("Normal", "Acid", "Screech", "Bass", "Lead").forEachIndexed { i, m ->
                     Btn(m, selected = (patch["mode"] as? Number)?.toInt() == i) { patch["mode"] = i }
                 }
@@ -426,7 +431,7 @@ fun TrainingScreen(ctrl: AppController) {
         LazyColumn(Modifier.fillMaxSize().padding(top = 6.dp)) {
             items(ctrl.lessons) { l ->
                 ListRow(r?.lesson?.id == l.id, { ctrl.startLesson(l) }) {
-                    Txt("%02d".format(l.id), 12, Ui.dim, modifier = Modifier.width(28.dp))
+                    Txt(l.id.zp(2), 12, Ui.dim, modifier = Modifier.width(28.dp))
                     Txt(l.title(lang), 13, modifier = Modifier.weight(1f))
                     Txt("${l.steps.size}", 11, Ui.dim)
                 }
@@ -474,7 +479,7 @@ fun SettingsScreen(ctrl: AppController) {
         Section("Touch") {
             Toggle(S["shift_lock"], g.shiftLock) { g.shiftLock = it; refresh++ }
             Toggle(S["haptics"], g.haptics) { g.haptics = it; refresh++ }
-            SliderRow(S["knob_sens"], g.knobSensitivity, 0.3f, 3f, { "%.1f×".format(it) }, { g.knobSensitivity = it; refresh++ }, 130)
+            SliderRow(S["knob_sens"], g.knobSensitivity, 0.3f, 3f, { it.fx(1) + "×" }, { g.knobSensitivity = it; refresh++ }, 130)
         }
         Section(S["audio"]) {
             Toggle(S["voices48"], g.performancePolyphony) {
@@ -484,7 +489,7 @@ fun SettingsScreen(ctrl: AppController) {
             Toggle(S["low_latency"], ctrl.settings.lowLatency) { ctrl.settings.lowLatency = it; ctrl.saveSettings(); ctrl.pauseAudio(); ctrl.resumeAudio(); refresh++ }
             Stepper(S["buffer"], ctrl.settings.bufferBursts, 1, 8) { ctrl.settings.bufferBursts = it; ctrl.saveSettings(); ctrl.pauseAudio(); ctrl.resumeAudio(); refresh++ }
             val info = ctrl.engine?.outputInfo()
-            if (info != null && info[0] > 0) Txt("${info[0]} Hz · burst ${info[1]} · xruns ${info[2]} · %.1f ms".format(info[3] / 10f), 12, Ui.dim)
+            if (info != null && info[0] > 0) Txt("${info[0]} Hz · burst ${info[1]} · xruns ${info[2]} · ${(info[3] / 10f).fx(1)} ms", 12, Ui.dim)
             Txt("Samples: ${ctrl.samplesLoaded} · " + (if (ctrl.audioRunning) "Audio OK" else "Audio off"), 12, Ui.dim)
         }
         Section(S["about"]) { Txt(S["about_text"], 12, Ui.dim, maxLines = 5) }

@@ -59,3 +59,35 @@ Expected first-time problems, which can't be checked here:
 * The shared UI was compiled against Compose Desktop 1.5. An API that behaves differently on Android would show up as a compile error in `:app:compileDebugKotlin`.
 
 The APK is about 60 MB (57 MB uncompressed WAV assets, `noCompress` for fast loading).
+
+## 5. Web version (browser, laptop)
+
+A separate Gradle build in `web/` (it needs Kotlin 2.1 + Compose Multiplatform 1.7.3, the Android/JVM build stays on
+Kotlin 2.0). It compiles the shared sources of `hardware-simulator`, `firmware-simulator` and `ui` for Kotlin/Wasm.
+
+Requirements: JDK 17+, Python 3, Node.js (Gradle downloads its own for webpack), **Emscripten 7.0.5** (`em++` on `PATH`).
+
+```bash
+./gradlew -p web wasmJsBrowserDistribution        # production; ...DevelopmentExecutableDistribution for a debug build
+# output: web/build/dist/wasmJs/productionExecutable  (serve it with any static web server)
+NODE_PATH=$(npm root -g) node web/tools/smoke_test.js web/build/dist/wasmJs/productionExecutable /tmp/shot   # needs playwright
+```
+
+The build runs two helper tasks: `packContent` (`web/tools/pack_content.py`: `assets.json` with all text assets,
+`soundbank.pack` with the 500 WAVs) and `buildEngine` (`web/engine/build_engine.sh`: `e2engine.mjs`, the C++ engine as
+WebAssembly, embedded in one ES module).
+
+How it runs in the browser (`web/src/wasmJsMain/resources/`):
+
+* `index.html` shows a loading bar, `e2bridge.mjs` downloads the content (≈ 61 MB) and starts **two engine instances**:
+  one on the main thread (exports, waveforms, kick/synth rendering, virtual file system persisted in IndexedDB under
+  `/storage`) and one in an **AudioWorklet** (`e2worklet.mjs`, real-time audio, 128-frame blocks). State changes go to
+  both, real-time-only commands (play, notes, …) only to the worklet; the transport status comes back from the worklet.
+* Browsers start audio only after a user gesture: the first click or key press resumes the `AudioContext`.
+* Exports become browser downloads; WAV import uses the file picker; MIDI input uses Web MIDI (Chrome/Edge).
+* Requires WebAssembly GC: Chrome/Edge 119+, Firefox 120+, Safari 18.2+.
+
+**CI:** `.github/workflows/electribesim-web.yml` builds the production bundle, runs the smoke test in headless
+Chromium and force-pushes the site to the branch `gh-pages` (a single commit holding only the generated files).
+To serve it, the repository owner enables GitHub Pages once: *Settings → Pages → Build and deployment → Source:
+Deploy from a branch → `gh-pages` / `(root)`*. URL: `https://<owner>.github.io/<repo>/`.
