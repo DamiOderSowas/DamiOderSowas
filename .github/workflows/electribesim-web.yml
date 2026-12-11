@@ -43,12 +43,21 @@ jobs:
       - name: Build web app (production)
         run: ./gradlew --no-daemon -p web wasmJsBrowserDistribution
 
-      - name: Browser smoke test (headless Chromium)
+      - name: Browser smoke test (headless Chromium, current)
         run: |
-          mkdir -p /tmp/smoke && cd /tmp/smoke && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1.49.1
+          mkdir -p /tmp/smoke && cd /tmp/smoke && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1.63.0
           npx playwright install --with-deps chromium
           cd "$GITHUB_WORKSPACE/ElectribeSim"
           NODE_PATH=/tmp/smoke/node_modules node web/tools/smoke_test.js web/build/dist/wasmJs/productionExecutable /tmp/smoke/shot
+
+      # Older browsers: informational only (Chromium 131 = Chrome from Nov 2024)
+      - name: Browser compatibility check (Chromium 131)
+        continue-on-error: true
+        run: |
+          mkdir -p /tmp/smoke131 && cd /tmp/smoke131 && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1.49.1
+          npx playwright install chromium
+          cd "$GITHUB_WORKSPACE/ElectribeSim"
+          NODE_PATH=/tmp/smoke131/node_modules node web/tools/smoke_test.js web/build/dist/wasmJs/productionExecutable /tmp/smoke/old
 
       - name: Prepare site
         run: |
