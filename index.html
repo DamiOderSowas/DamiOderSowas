@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ElectribeSim – inoffizieller Simulator</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #0e0c0f; overflow: hidden; }
+    #app { position: fixed; inset: 0; }
+    #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 14px; color: #e8e2ea; font: 15px system-ui, sans-serif; background: #0e0c0f; z-index: 10; text-align: center; padding: 20px; }
+    #loading .bar { width: min(420px, 80vw); height: 6px; background: #2a2430; border-radius: 3px; overflow: hidden; }
+    #loading .fill { height: 100%; width: 0; background: #d23a3a; transition: width .15s; }
+    #loading small { color: #9a90a0; max-width: 560px; line-height: 1.5; }
+    #loading .err { color: #ff8a80; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="loading">
+    <b>ElectribeSim</b>
+    <div id="what">Lade … / Loading …</div>
+    <div class="bar"><div class="fill" id="fill"></div></div>
+    <small>Inoffizieller Simulator, nicht von KORG. Alle Sounds sind selbst synthetisiert (CC0).<br>
+      Unofficial simulator, not made by KORG. All sounds are self-synthesised (CC0).<br>
+      Ton startet nach dem ersten Klick · Sound starts after the first click.</small>
+  </div>
+  <script type="module">
+    import { initE2 } from './e2bridge.mjs';
+    const what = document.getElementById('what'), fill = document.getElementById('fill');
+    try {
+      if (typeof WebAssembly !== 'object') throw new Error('WebAssembly fehlt / not supported');
+      await initE2((label, f) => { what.textContent = label + ' … ' + Math.round(f * 100) + ' %'; fill.style.width = (f * 100) + '%'; });
+      what.textContent = 'Start …';
+      const s = document.createElement('script');
+      s.src = 'app.js';
+      s.onerror = () => { throw new Error('app.js'); };
+      document.body.appendChild(s);
+    } catch (err) {
+      what.className = 'err';
+      what.textContent = 'Fehler / Error: ' + err + '\n\nBitte einen aktuellen Chrome oder Edge verwenden.\nPlease use a current Chrome or Edge.';
+      console.error(err);
+    }
+  </script>
+</body>
+</html>
