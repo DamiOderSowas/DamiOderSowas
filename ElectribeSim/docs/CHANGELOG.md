@@ -9,6 +9,10 @@
   the `gh-pages` branch.
 
 ### Changed
+- Panel look closer to the reference photo (colours measured from it): darker matte red body with top-edge light,
+  LCD recessed in the body with steel-blue backlight and a dark inverted middle band, knobs with dark skirt and thin
+  light indicator, smooth red value dial, dark rubber buttons that glow when lit, pad LEDs diffused under the rubber,
+  black touch pad without grid.
 - Shared code made platform-neutral: `Text.kt` (number formatting, monotonic clock), `E2Engine` interface,
   `EngineCommands`, path-based storage in `Platform` (`JvmFiles` on Android/desktop).
 - Extended mode: tab and filter rows wrap instead of scrolling sideways (reachable with a mouse).
